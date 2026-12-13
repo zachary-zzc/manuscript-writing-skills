@@ -63,4 +63,13 @@ After repairing or compressing a passage, repeat the necessity, scope-concordanc
 
 Do not let adjacency imply that one experiment produced another experiment's result. State documented analytical dependencies; otherwise identify the change of study or condition. Check that unfamiliar terms, acronyms and implementation details do not interrupt the scientific reasoning. Apply the [qualification rules](writing-style.md#remove-defensive-writing-without-hiding-boundaries) so necessary boundaries remain with their claims without repetitive defensive endings.
 
+### Show how the argument develops
+
+For a substantive passage review or revision, show the author a compact outline of the argument alongside the prose, unless they request prose alone. Use sentence numbers or opening words to show what each sentence contributes, in order, within each paragraph. Explain how the paragraphs lead from one question or finding to the next. Include these observations in the existing review. Keep the check internal for routine copyedits.
+
+- Test the heading against the full passage. For a comparative claim, identify the comparator and measured outcome. If either changes across experiments, make the change explicit and avoid implying a single comparison.
+- Locate each unclear link and explain what the reader would have to infer. If the evidence supports the link, show the specific wording, reordering or transition that clarifies it. Add a sentence only when it explains why the next question follows or introduces a necessary distinction.
+- If the evidence is missing, narrow the claim or flag what remains unknown. Check changes in evaluators, samples, scoring scales and denominators against the cited evidence. Retain exceptions that change the interpretation.
+- Recheck the revised sequence, including paragraph boundaries. Distinguish gaps repaired in the prose from questions that still need evidence.
+
 Selected additions adapted and rewritten from Nature guidance; see [integration provenance](nature-integration.md).
