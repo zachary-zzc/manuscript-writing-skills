@@ -15,7 +15,7 @@ For Nature or Nature Portfolio targets, follow the [canonical Nature integration
 
 Read the shared [interaction contract](../manuscript-workflow/references/contract.md) directly before work. Reuse the task’s confirmed Easy, Normal or Expert mode and accepted decisions; do not invoke the coordinator or repeat intake merely because the section skill changes.
 
-Read [section.md](references/section.md), the shared [writing style](../manuscript-workflow/references/writing-style.md), and the scoped [paragraph review](../manuscript-workflow/references/paragraph-review.md). Apply full-draft requirements only at their stated scope; the section reference preserves author overrides and binding-format conflicts.
+For substantive subsection work, follow the [Results production loop](references/section.md#results-production-loop) from evidence verification through paragraph planning and sentence review. Read [section.md](references/section.md), the shared [writing style](../manuscript-workflow/references/writing-style.md), and the scoped [paragraph review](../manuscript-workflow/references/paragraph-review.md). Apply full-draft requirements only at their stated scope; the section reference preserves author overrides and binding-format conflicts.
 
 Read only the matching prerequisites and guidance in [results-conditions.md](references/results-conditions.md). Study type and writing mode are independent; these rules do not request new experiments or instruments.
 

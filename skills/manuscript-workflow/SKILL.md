@@ -50,7 +50,7 @@ Track progress, author decisions and verification separately against the relevan
 | Scientific question, contribution, drawback map, storyline and Results architecture | [manuscript-storyline](../manuscript-storyline/SKILL.md) |
 | Title and Abstract | [manuscript-abstract](../manuscript-abstract/SKILL.md) |
 | Introduction | [manuscript-introduction](../manuscript-introduction/SKILL.md) |
-| Results subsections and conditional evidence reporting | [manuscript-results](../manuscript-results/SKILL.md) |
+| Results subsection planning, sentence-level drafting and evidence reporting | [manuscript-results](../manuscript-results/SKILL.md) |
 | Discussion, limitations and scientific ending | [manuscript-discussion](../manuscript-discussion/SKILL.md) |
 | Methods, procedures and reproducibility description | [manuscript-methods](../manuscript-methods/SKILL.md) |
 | Supplementary Information and its main-text connections | [manuscript-supplementary](../manuscript-supplementary/SKILL.md) |
