@@ -2,7 +2,7 @@
 
 Apply these rules at the requested scale, in every interaction mode and language. The confirmed mode governs human checkpoints. A paragraph edit does not require rebuilding the paper. Reuse the accepted storyline, terminology, factual basis and author decisions. Current, scoped author instructions and verified target requirements take precedence over defaults.
 
-Read and apply the **Editorial Guideline (mandatory default)** in [release narrative and defensive-writing](release-narrative-rules.md) before drafting, revising or polishing.
+Resolve the scientific question and any missing logical step before judging tone. Apply the [editorial guidance](release-narrative-rules.md) to the contribution and the actual comparison.
 
 ## Establish the scientific story
 
@@ -58,7 +58,7 @@ Prefer “average” in ordinary prose when accurate. Preserve arithmetic versus
 
 ## Remove defensive writing without hiding boundaries
 
-Apply the mandatory [release narrative and defensive-writing rules](release-narrative-rules.md) in addition to the local checks below.
+Use the [defensive-writing audit](release-narrative-rules.md#mandatory-defensive-writing-audit) at the requested scope.
 
 State supported findings confidently and proportionately. Avoid unsolicited declarations about what the authors are not claiming, not attempting or not intending. Do not add generic warnings merely because the work involves AI, prediction or computation. Every stated constraint needs a verified design choice, missing measurement, observed failure or specific uncertainty.
 

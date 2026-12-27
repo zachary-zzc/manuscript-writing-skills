@@ -1,17 +1,11 @@
 ---
-name: "manuscript-figures"
-description: "Plan, create or revise scientific manuscript figures, panels, tables and captions, including reproducible static plots. Use for manuscript artwork and display legends; exclude interactive Crux bundles and unrelated visualizations."
+name: manuscript-figures
+description: "Plan, create or verify scientific manuscript figures, tables, captions and layout, including reproducible static plots."
 ---
 
 # Manuscript Figures
 
-Read the [shared manuscript contract](../manuscript-workflow/references/contract.md) first. Reuse the task's confirmed Easy, Normal or Expert mode, scientific storyline, evidence and visual profile. This skill does not restart intake or introduce another review mode.
-
-## Hard rules for manuscript narrative
-
-Apply the **Editorial Guideline (mandatory default)** in [release narrative and defensive-writing rules](../manuscript-workflow/references/release-narrative-rules.md) before drafting, restructuring, polishing, auditing, or reviewing. They are hard defaults, with special priority for manuscript writing, storyline, idea framing, and innovation claims. When the user supplies manuscript text, perform the required point-by-point defensive-writing audit and give a concrete rewrite for every instance. Preserve material limitations, negative findings, uncertainty, ethics, safety, and reproducibility boundaries as precise evidence or scope statements.
-
-For Nature or Nature Portfolio targets, follow the [canonical Nature integration map](../manuscript-workflow/references/nature-integration.md) and load only the relevant `nature-shared` reference; this manuscript skill remains the owner.
+Use the [shared Academic Writing rules](../manuscript-workflow/references/contract.md) once for this task. Check what scientific comparison the display must make legible. For bounded edits preserve the accepted design and verify the affected evidence and rendering.
 
 ## Figure gate for a new or full manuscript
 

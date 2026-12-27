@@ -27,9 +27,11 @@ For a new or full manuscript, create the table scaffold at H0 and complete its b
 
 Choose terminology under the [writing guidance](writing-style.md#establish-the-scientific-story). Check that first-use definitions explain necessary unfamiliar concepts before later claims depend on them. Preserve original instruments, quotations and identifiers under the [source-preservation rules](../../manuscript-audit/references/audit.md#scope-evidence-and-findings); add a crosswalk when revised terminology differs from historical wording.
 
+When notation is dense, compare each symbol's definition, inputs, units and scope side by side at first use, later use, in displayed equations, figures, legends and SI. Flag the earliest unexplained switch. Check the scientific relation before renaming. Preserve distinct definitions where scope is explicit. Keep the table internal unless a reader glossary was requested or required.
+
 ### 2. Paragraph reverse outline
 
-For every paragraph within scope, record:
+For substantive work, use the existing record for each paragraph in scope. For a short edit, check the same relationships in context without producing a report.
 
 **Stable ID → purpose → principal claim → evidence or reasoning → relation to the preceding paragraph → contribution to the next step → outcome and repair.**
 
@@ -41,6 +43,8 @@ Examine each paragraph and its boundaries with neighbouring paragraphs:
 - Does its conclusion follow from its evidence and prepare the next step appropriately?
 
 Flag missing premises, unexplained topic changes, unsupported inferential jumps, repeated introductions and unnecessary backward movement. A finding-first topic sentence is appropriate when the paragraph supplies its supporting evidence. Returning to an earlier topic is acceptable when its purpose is explicit. Check subsection headings against the actual contents and apply the [section gates](writing-quality.md#section-gates); do not invent paragraph counts or compulsory section splits beyond the applicable section requirements and author instructions.
+
+For a confusing passage, locate the first sentence that makes the reader supply a new premise. Explain the cause before choosing whether to add, move or remove text. Where a heading promises an answer, ensure readers reach that answer before a side issue. If the connection depends on a comparison, make the baseline explicit before interpreting the number.
 
 Repair the reasoning through reordering, splitting, merging or supplying a supported connection. A transition word cannot substitute for a missing logical relationship.
 

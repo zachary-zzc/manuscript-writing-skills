@@ -2,21 +2,28 @@
 
 For current-state assessment, resuming work or selecting the next action, use [workflow-state.md](workflow-state.md). For new or full-manuscript work, H0–H12 define mandatory dependency gates. Preparation may run in parallel where prerequisites allow, but no applicable gate may be silently skipped.
 
-Read this guide for a complete manuscript or revision spanning sections. For a bounded section task, use its focused skill directly. The coordinator selects the next owner; the shared contract controls review and evidence boundaries.
+Read this guide for a complete manuscript or revision spanning sections. For a bounded section task, use the corresponding shortcut with the same shared rules. The coordinator selects the next owner; the shared contract controls review and evidence boundaries.
 
 ## Confirm the mode once
 
 The [shared contract](contract.md#confirm-the-mode-once) owns mode selection and persistence. Read it directly once per continuing task; skill maintenance needs no manuscript mode.
 
-## Maintain one storyline sheet
+## Intake and dependencies
 
-Use [manuscript-storyline](../../manuscript-storyline/SKILL.md) and its [planning guide](../../manuscript-storyline/references/planning.md#maintain-one-storyline-sheet). Keep one current record and preserve accepted decisions across section handoffs.
+For a new paper, complete draft or substantial restructuring, establish H0 before drafting prose. Reuse verified information and the [current record](workflow-state.md). Mark each item PASS, BLOCKED or N/A with an evidence-based reason. Verify facts defining the outcome now even though final Methods prose comes later.
+
+1. Article type, target journal or publisher, language, source format, output format, template/class, bibliography style and figure dimensions.
+2. Authoritative evidence inventory covering data, analyses, procedures, source manuscripts, existing figures, tables and Supplementary Information.
+3. A framework-record scaffold containing the question, evidence boundary, open decisions, term-table scaffold and known dependencies.
+4. A claim–source ledger scaffold for background, motivating drawbacks, method-dependent claims, novelty statements and relevant interpretation.
+5. A visual and SI allocation scaffold showing which claims may require main displays, supplementary displays or an evidence-based N/A decision.
+6. An output/package plan covering the expected main text, SI, references, figures, source files and compiled outputs.
+
+A mandatory BLOCKED item prevents complete-prose drafting for that dependency. Produce only a dependency diagnosis, framework scaffold or explicitly provisional artifact until it is resolved. H1–H4 must then complete the framework record, term table, claim–evidence map and Results architecture before H5–H7 figure-linked Results production begins. A complete manuscript requires every applicable H0–H12 gate, with no silent omission. The interaction mode changes review granularity and never waives this gate.
 
 ## New manuscript: H0–H12
 
-Use manuscript-storyline for H1–H4, manuscript-figures for H5–H6, manuscript-results for H7, manuscript-introduction for H8, manuscript-methods for H9M, manuscript-supplementary for H9S, manuscript-discussion for H10, manuscript-abstract for H11, and the coordinator plus manuscript-audit for H12. Resolve these through the [owner table](../SKILL.md#select-the-owner).
-
-Read actual results and sources before recommendations. Prepare concrete evidence-backed artifacts before requesting a decision; do not ask the author to invent the story from an empty template.
+Follow the order below for a full research manuscript, preserving documented article-type exceptions. Use the [owner table](../SKILL.md#select-the-owner) and the [multi-pass audit](../../manuscript-audit/references/audit.md#multi-pass-manuscript-audit) at each relevant stage. Distinguish production order from the order readers see. Inventory supporting materials early. At H1–H4 apply the [planning guide](../../manuscript-storyline/references/planning.md) and [literature checks](literature.md). Revisit the argument whenever an assumption changes what can be concluded.
 
 | Checkpoint | Artifact and decision |
 |---|---|
@@ -37,27 +44,37 @@ Read actual results and sources before recommendations. Prepare concrete evidenc
 
 ### Required production sequence
 
-1. Complete H0 and record all mandatory dependencies, owners and blocked inputs. Resolve each dependency at its own gate rather than treating H0 as a substitute for H1–H12.
-2. Complete H1–H4 from actual evidence, including the framework record, terminology table, claim–evidence map, permitted inferences and ordered Results architecture. Do not start figure production or Results prose before this record is complete for the selected mode.
-3. Complete H5 by mapping every core claim to a panel, retained data/artwork, encoding, caption and main/SI destination.
-4. Complete H6 with representative real-data prototypes. Iterate geometry, typography, encodings, captions and source fidelity before extending the design.
-5. Complete H7 by writing Results around the accepted figures, then revise Results and figures together until claim–evidence–display alignment passes.
-6. Complete H8 Introduction from the stabilized problem, literature ledger, contribution and Results.
-7. Complete H9M Methods from actual procedures, records and the stabilized Results.
-8. Complete H9S Supplementary Information as an independent evidence package. Apply the same figure gates to supplementary figures and reconcile every main-text pointer, number, citation and asset.
-9. Complete H10 Discussion from the accepted findings, figure interpretation, Methods and SI-supported limitations.
-10. Complete H11 Abstract and title only after the body, figures and SI stabilize.
-11. Complete H12 with the full main/SI package and multi-pass audit.
-
-Methods records may be inventoried earlier, but final Methods prose follows the stabilized Results. SI preparation may begin from the H0 inventory, but H9S must be completed and independently verified after the Results and figure set stabilize. An explicitly requested provisional section must be labelled provisional and cannot satisfy its final gate. H2 concerns prior approaches and unresolved scientific needs; track this study's limitations separately in interpretation and H10. Manufacture neither evidence nor display to fill a template.
+Use the table in order. H7 follows the real-data prototypes when displays apply. Stabilize Results and figures before final prose for H8–H11. H9S remains independent of H9M. An earlier provisional item cannot satisfy a final checkpoint.
 
 ### Interaction at each checkpoint
 
-Use the [shared checkpoint review table](contract.md#review-at-the-applicable-checkpoint). Easy performs the applicable decisions internally; Normal and Expert retain their established review granularity and accepted decisions across skills. Load only the relevant section owner.
+Easy handles all applicable checkpoints internally. Use the following criteria in Normal and Expert.
+
+| Checkpoint | Normal review | Expert review |
+|---|---|---|
+| H1 | Principal finding, contribution, claim scope. | Candidate findings, evidence, novelty and interpretation. |
+| H2 | Supported drawback map, optionally with H3. | Each drawback, citation, consequence and experimental connection. |
+| H3 | Complete framework record, storyline, term table and main message. | Each logical step, transition, term-table distinction and meaningful framing alternative. |
+| H4 | Results order, headings, focus, decisive evidence and main/SI allocation. | Each subsection's question, conclusion, design, comparison, term-table dependency and role. |
+| H5 | Main/SI map, principal visual messages and canonical labels. | Every display, panel sequence, allocation, source, comparison and term-table dependency. |
+| H6 | Representative prototype with draft labels and legends. | Necessary figures/panels, encodings, layout, interpretation, legends and final-size readability. |
+| H7 | Each substantive subsection with displays as a unit; explicit batches allowed. | Plan, individual paragraphs/agreed small batches, panels/legends, completed section. |
+| H8 | Outline and complete Introduction. | Outline and paragraph purposes, then the complete prose preview followed by paragraph-by-paragraph confirmation. |
+| H9M | Consequential protocol/factual ambiguities and material scientific choices. | Structure, procedures, definitions, equations and statistics section by section; paragraph detail where needed. |
+| H9S | SI scope, allocation and material evidence choices. | Inventory, outline, supporting analyses, SI figures/tables, captions, callouts, numbering, cross-references and compiled pages section by section; paragraph detail where needed. |
+| H10 | Consequential interpretation changes; otherwise with H12. | Argument, paragraphs, prior work, limitations and closing synthesis. |
+| H11 | Complete abstract and title choice. | Headline selection, evidence balance, individual sentences and alternatives. |
+| H12 | Integrated draft and material remaining decisions. | Whole argument, cross-section consistency, displays, SI and open issues. |
+
+Normal may combine packets while preserving discovery, drawbacks, storyline, Results and visualization decisions. Apply the [terminology and logical-continuity audit](paragraph-review.md#terminology-and-logical-continuity) at the relevant scope before presenting prose in H7–H11 and the integrated H12 packet. Include terminology decisions and consequential paragraph/sentence logic findings in those existing checkpoints; do not add separate approval stops for routine repairs. Expert reviews scientific meaning and communication, not every typo as a new decision.
 
 ## Whole-section preview and paragraph review
 
-Follow the [shared Expert preview and paragraph-review contract](contract.md#whole-section-preview-and-paragraph-review). This applies at the requested scope; loading another skill does not reset the review position.
+For substantive section drafting or revision in Expert, prepare the complete requested section and apply the [terminology and logical-continuity audit](paragraph-review.md#terminology-and-logical-continuity) to every sentence, adjacent sentence pair and paragraph boundary before presenting it. Audit the revised wording itself after repairs; an audit of the earlier version does not validate the replacement. Keep preparation comprehensive even when approval proceeds in small units.
+
+Present the full section as readable plain prose for review, without LaTeX commands or a code block, unless the author requests another format. Then seek confirmation of one paragraph at a time, starting with the first unapproved paragraph. Showing the full draft does not approve its later paragraphs or terminology. Preserve accepted decisions, revise the paragraph under review, and recheck its boundaries with neighbouring paragraphs before advancing. Review acceptance and source-file application follow the author's existing authorization.
+
+A request for a bounded local edit, a different review order, source format or an agreed batch overrides this default within that scope. Normal and Easy retain their mode-specific review granularity; do not add paragraph approval stops to Easy.
 
 ## Results production loop
 
@@ -78,8 +95,14 @@ Identify the authoritative source, accepted decisions, requested scope and prote
 
 ## Decisions, audit and completion
 
-Present each required checkpoint with a recommendation, artifact, evidence, precise decision and next authorized work. Accept/revise/defer applies to the identified scope. Decisions persist across sessions. Deferral holds only dependent work; silence is not approval. In Normal/Expert, reopen a material finding, drawback, Results conclusion, order, comparison or figure interpretation only when new evidence/dependent changes warrant it; show affected story elements together. Easy resolves supported choices and reports unresolved dependencies without asking.
-
-Run the multi-pass audit during production and at H12. Verify one coherent argument across title, abstract, Introduction, Results, displays, Discussion and SI; Methods must describe actual procedures and SI must supply meaningful, traceable support. Numerical errors, false labels, unsupported mechanisms, invented data, orphan SI items and defensive-language failures are not optional presentation choices.
+Preserve the [review decision and verified version](workflow-state.md#update-after-feedback-or-a-specialist-return). In Normal and Expert record whether the requested unit was accepted, revised or deferred. Distinguish scientific support from writing quality, a rendered file from an inspected one, and a finished draft from a package ready for submission.
 
 Report scientific support, terminology and defensive-language review, numerical reproduction, visual fidelity/readability, caption alignment, export/package verification, compilation and applicable venue compliance separately. Normal/Expert present the actual inspected package for final review; Easy performs the same checks internally and reports unresolved gates. Apply the feedback-learning contract in [learning.md](learning.md).
+
+## Assemble and deliver
+
+Lock the target journal or publisher template, source format, class/style, bibliography system, figure dimensions and output requirements at H0. If the target is unknown, mark the package **provisional** and do not describe generic output as journal-formatted. Retain the selected template and all figure/bibliography dependencies.
+
+Assemble main text, SI, displays, legends, references and supporting material. Compile the actual main and supplementary sources, resolve every citation and bibliography record, and inspect equations, floats, tables, figures, captions, numbering, page fit and final-size artwork. Run the multi-pass manuscript audit in [audit.md](../../manuscript-audit/references/audit.md#multi-pass-manuscript-audit) and report scientific support, terminology/defensive-language status, numerical reproduction, visual layers, compilation, layout, package completeness and venue compliance separately. Apply the [completion rule](workflow-state.md#recover-one-current-state) to the actual delivered version.
+
+Open the actual delivery package and check the editable main text, SI, compiled PDFs and submission letter together. Confirm that every main-text callout and hyperlink reaches the intended item, that SI figures and tables are visible under their printed numbers, and that each display shows the quantities described in the text. When files are consolidated or replaced, update the package manifest, links and any promises about attached data or code in the letter before removing superseded attachments. Verify the current journal's rules for separate data files and preserve internal reproducibility material at its authorized location.

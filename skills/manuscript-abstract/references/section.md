@@ -12,4 +12,6 @@ Build one continuous argument from background and problem to contribution, princ
 
 Select concrete results that establish central claims, identifying the measured object, metric and comparison where quantitative. Avoid both vague success statements and an inventory of numbers. Distinguish reconstruction or verification of known analyses from question-driven investigation, and separate studies whose juxtaposition could imply one discovery pipeline. Where human intervention is an actual study condition contributing to a headline result, identify that role. Omit fine-grained validation procedures unless they are the headline innovation. Mention resource scale only when essential to the present contribution, with credit intact. Include a boundary here when the headline would otherwise mislead, not every implementation constraint.
 
+For the headline comparison, check which observations account for the effect and which do not. If readers could mistake a measured intermediate outcome for a different real-world benefit, name the actual outcome in the title or Abstract. State the central result and its material cost together when both determine the conclusion.
+
 **Gate:** a nonspecialist can explain the need, advance and strongest evidence without opening Methods. Every headline number and conclusion agrees with the body.

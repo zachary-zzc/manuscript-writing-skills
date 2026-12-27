@@ -1,12 +1,12 @@
 # Nature guidance: sources and integration boundaries
 
-This is a maintenance reference, not an additional drafting workflow. Selected guidance was adapted and rewritten on 2026-10-28 from [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67), commit `4a04b953c13c57adc51e202ce296597f00d29d67`. The repository is an author-maintained skill collection, not official Nature Portfolio policy.
+Use the routing map for matching Nature tasks and the source notes for maintenance. Selected guidance was adapted and rewritten on 2026-10-28 from [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67), commit `4a04b953c13c57adc51e202ce296597f00d29d67`. The repository is an author-maintained skill collection, not official Nature Portfolio policy.
 
 The existing manuscript suite remains the standard where guidance conflicts. Its confirmed Easy/Normal/Expert mode, accepted decisions, section structure and length requirements, evidence boundaries and delivery defaults remain in force. Current explicit user instructions and applicable higher-priority instructions govern as before; surface a conflict with verified venue requirements rather than silently changing an author default.
 
 ## Canonical active architecture
 
-The 11 `manuscript-*` skills are the canonical authoring, editing, figures and audit suite. Nature-specific writing and polishing are journal modes within those owners, supported by the references in `nature-shared`; they are not separate authoring workflows. The former `nature-writing` and `nature-polishing` routers were retired on 2026-11-06 and preserved in the local skills archive for rollback or selective migration. `nature-reviewer` remains separate because it evaluates from the reviewer side rather than drafting or polishing author prose.
+Academic Writing has one coordinator, `manuscript-workflow`. Its ten named shortcuts share the same [editing rules](contract.md) and retain their specialist references. Nature-specific writing and polishing are journal modes within those owners, supported by the references in `nature-shared`; they are not separate authoring workflows. The former `nature-writing` and `nature-polishing` routers were retired on 2026-11-06 and preserved in the local skills archive for rollback or selective migration. `nature-reviewer` remains separate because it evaluates from the reviewer side rather than drafting or polishing author prose.
 
 The active rule is one owner per behavior: section owners write sections, `manuscript-polishing` owns language editing, `manuscript-figures` owns visual design and verification, `manuscript-audit` owns integrated QA, and `manuscript-workflow` routes whole-paper and submission work.
 
@@ -23,6 +23,8 @@ The active rule is one owner per behavior: section owners write sections, `manus
 | Generic polishing or translation | `manuscript-polishing` | The relevant Nature corpus or journal-format reference only when the target requires it |
 | Whole-manuscript, submission or revision package | `manuscript-workflow` | `nature-shared` references plus `submission-and-revision.md` and current official instructions |
 | Pre-submission reviewer simulation | `nature-reviewer` | Reviewer references only; do not turn review into authoring |
+
+In the sibling [Nature core library](../../nature-shared/core/) load only the relevant [Abstract](../../nature-shared/core/nature-abstract.md), [Introduction](../../nature-shared/core/nature-introduction.md), [Results and Discussion](../../nature-shared/core/nature-results-discussion.md), [Discussion language](../../nature-shared/core/discussion-argument-language.md) or [main text and SI](../../nature-shared/core/main-text-discipline.md) guidance. Check [journal format notes](../../nature-shared/journal-formats/) against current official instructions.
 
 ## Source mapping
 

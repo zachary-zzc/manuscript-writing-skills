@@ -3,13 +3,13 @@
 ## Contents
 
 - [0. Diagnosis workflow (do this first)](#0-diagnosis-workflow-do-this-first)
-- [1. The "loose / 松散" float page — top-align the glue](#1-the-loose-松散-float-page-top-align-the-glue)
-- [2. Wide-and-short figures can never fill a portrait page — fix at the source](#2-wide-and-short-figures-can-never-fill-a-portrait-page-fix-at-the-source)
+- [1. The loose (松散) float page. Top-align the glue](#1-the-loose-松散-float-page-top-align-the-glue)
+- [2. Wide-and-short figures can never fill a portrait page. Fix at the source](#2-wide-and-short-figures-can-never-fill-a-portrait-page-fix-at-the-source)
 - [3. Do NOT rotate to landscape (Nature house style)](#3-do-not-rotate-to-landscape-nature-house-style)
-- [4. Float backlog → stranded section headings](#4-float-backlog-stranded-section-headings)
-- [5. [H] and placeins — sharp edges](#5-h-and-placeins-sharp-edges)
-- [6. Multi-panel main-text figures — stack, don't cram](#6-multi-panel-main-text-figures-stack-dont-cram)
-- [7. Page-count is not the metric — fullness is](#7-page-count-is-not-the-metric-fullness-is)
+- [4. Float backlog. Stranded section headings](#4-float-backlog-stranded-section-headings)
+- [5. [H] and placeins. Sharp edges](#5-h-and-placeins-sharp-edges)
+- [6. Multi-panel main-text figures. Stack, don't cram](#6-multi-panel-main-text-figures-stack-dont-cram)
+- [7. Page-count is not the metric. Fullness is](#7-page-count-is-not-the-metric-fullness-is)
 - [8. Quick checklist](#8-quick-checklist)
 
 
@@ -40,7 +40,7 @@ layout from the `.tex` alone. Measure, don't guess.
 
 ---
 
-## 1. The "loose / 松散" float page — top-align the glue
+## 1. The loose (松散) float page. Top-align the glue
 
 **Symptom:** a page holding only floats (two tables, or a figure) has a big band of
 whitespace in the middle / above, content seemingly centered with gaps.
@@ -71,7 +71,7 @@ went from a centered gap to a tight top-aligned block). Apply it in the SI pream
 
 ---
 
-## 2. Wide-and-short figures can never fill a portrait page — fix at the source
+## 2. Wide-and-short figures can never fill a portrait page. Fix at the source
 
 **Symptom:** a figure (e.g. a 1×N strip of per-dataset bars) sits at full width but is
 short (aspect 3:1–4:1), leaving ~40–50% of the page empty; it also tends to strand the
@@ -111,7 +111,7 @@ but try the redraw first. If the user defers ("do what Nature does"), choose upr
 
 ---
 
-## 4. Float backlog → stranded section headings
+## 4. Float backlog. Stranded section headings
 
 **Symptom (very common in figure-heavy SI):** two or more section headings pile at the
 top of a page above a huge empty gap; their figures appear pages later.
@@ -150,7 +150,7 @@ also full. (In practice: a timeline figure had to be shrunk ~10% so its intro pa
 
 ---
 
-## 5. `[H]` and `placeins` — sharp edges
+## 5. `[H]` and `placeins`. Sharp edges
 
 - **`[H]`** (float package) does not float. If the figure doesn't fit in the remaining
   space it either page-breaks *before* itself (stranding preceding text) or overflows
@@ -168,7 +168,7 @@ also full. (In practice: a timeline figure had to be shrunk ~10% so its intro pa
 
 ---
 
-## 6. Multi-panel main-text figures — stack, don't cram
+## 6. Multi-panel main-text figures. Stack, don't cram
 
 - A 2×2 grid shrinks panels; for **wide** panels prefer a **single-column vertical stack**
   (`a` over `b` over `c` over `d`), each near full width, on a dedicated float page `[p]`.
@@ -190,7 +190,7 @@ also full. (In practice: a timeline figure had to be shrunk ~10% so its intro pa
 
 ---
 
-## 7. Page-count is not the metric — *fullness* is
+## 7. Page-count is not the metric. *Fullness* is
 
 Tightening loose pages can *reduce* count; enlarging short figures to fill pages can
 *increase* it. Both are correct. A 20-page SI where every page is full beats a 19-page SI

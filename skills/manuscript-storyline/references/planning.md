@@ -13,6 +13,8 @@ Keep one current sheet alongside a sustained manuscript project, rather than a n
 5. Main displays, panel purposes and supporting SI.
 6. Integrated scientific meaning, material boundaries, terminology decisions, accepted decisions and open questions.
 
+Before drafting, explain internally what a reader in an adjacent field could decide before this study and what the evidence now lets them decide. If the answer only lists components, return to the closest evidence and the actual result. While exploring, label the argument provisional. When editing an accepted argument, preserve it unless evidence or the author’s scope warrants reopening it.
+
 Use the argument spine **scientific need → real unresolved question → central advance/discovery → supporting findings → scientific meaning**. This is an argument structure, not a fixed paragraph sequence. Order evidence by scientific dependency and importance, not component inventories, work chronology or plot-generation order.
 
 ## Framework record and term-table gate
@@ -32,7 +34,9 @@ The term table is a working artifact, not a list of style preferences. H1–H4 e
 
 Read actual results and sources before recommendations. Prepare concrete evidence-backed artifacts before requesting a decision; do not ask the author to invent the story from an empty template.
 
-When developing a paper from an existing project, first reconcile its stated objective, planned comparisons, data versions, completed analyses, figures and validation records. Separate the original plan, observed results and proposed interpretations. If several paper arguments are plausible, compare each against the closest primary literature, its strongest supporting and contrary evidence, and the distinct question it would answer. For the leading argument, identify a competing explanation, the comparison that could distinguish them, and the result that would narrow or overturn the claim. Trace consequential conclusions to the actual analysis unit, denominator, effect size and uncertainty. Record missing evidence as a dependency; new analyses or data require their own authorization.
+Reconcile the original question, planned comparisons, data versions, completed analyses, figures and validation records. Separate plans, observations and interpretations. Explain in plain language what readers could already conclude from the [closest primary studies](../../manuscript-workflow/references/literature.md#search-the-scientific-question), what remained uncertain and which result changes that judgment. Compare plausible arguments against their distinct questions, assumptions and strongest supporting and contrary evidence. Distinguish the main contributions from work that enables or illustrates them. Preserve coequal findings.
+
+In the existing claim–evidence map, link each consequential answer to the specific result, its defining method or assumption and the relevant panel or source passage. Keep the comparison, analysis unit, denominator, effect size and uncertainty where applicable. For each leading claim, identify a credible alternative, the observation that distinguishes it and what would narrow or overturn the claim. If the evidence fits both explanations, state what both permit. Mark missing evidence as a dependency. New analyses or data require separate authorization.
 
 | Checkpoint | Artifact and decision |
 |---|---|
@@ -45,16 +49,7 @@ H2 concerns prior approaches and unresolved scientific needs; track this study's
 
 ## Review under the selected mode
 
-Easy performs applicable H1–H4 internally and records autonomous decisions as agent-selected, never author-confirmed merely because no question was asked.
-
-| Checkpoint | Normal review | Expert review |
-|---|---|---|
-| H1 | Principal finding, contribution, claim scope. | Candidate findings, evidence, novelty and interpretation. |
-| H2 | Supported drawback map, optionally with H3. | Each drawback, citation, consequence and experimental connection. |
-| H3 | Complete framework record, storyline, term table and main message. | Each logical step, transition, term-table distinction and meaningful framing alternative. |
-| H4 | Results order, headings, focus, decisive evidence and main/SI allocation. | Each subsection's question, conclusion, design, comparison, term-table dependency and role. |
-
-Normal may combine packets while preserving each discovery, drawback, storyline and Results-architecture decision. Present the recommendation, actual artifact, evidence, precise consequential choice and next authorized work. Use the [terminology and continuity checks](../../manuscript-workflow/references/paragraph-review.md) when framing the story; include consequential decisions in these checkpoints rather than adding separate approval stops for routine repairs.
+Use the shared [review table](../../manuscript-workflow/references/workflow.md#interaction-at-each-checkpoint) for H1–H4. Apply the [terminology and continuity checks](../../manuscript-workflow/references/paragraph-review.md) and present consequential choices at those checkpoints. In Easy, record autonomous choices as agent-selected.
 
 ## Existing argument and handoff
 
@@ -63,6 +58,8 @@ For a changed headline finding or whole-paper restructuring, revisit affected H1
 Test each planned Results subsection: does it advance, support or materially bound the central claim, have concrete evidence, and occupy the right place in the sequence? Move peripheral material to SI or integrate it where appropriate. Preserve important null results and qualifications; storyline emphasis must not suppress evidence. Do not force one drawback, module and subsection into a one-to-one mapping. Record main/SI allocation, story role, permitted inference and transition for each finding; do not force coequal findings into a false single-result claim.
 
 For a substantive Results plan or reorganisation, make each subsection's contribution testable: what becomes supportable here, and what inference, indispensable support or material boundary would disappear if this subsection were removed? Compare adjacent answers. Reusing a baseline is legitimate; presenting the same comparison and conclusion as another discovery is not. Combine overlapping demonstrations or identify the distinct question, competing explanation, scope or boundary resolved by the later evidence. Record that distinction in the existing H4 entry. Necessary support need not establish a separate discovery, and the argument need not follow a fixed progression towards mechanism or causality. Use only retained evidence; a missing discriminating test is a gap, not permission to run it.
+
+Before accepting the sequence, read the headings and first sentences without product names, figure numbers or evaluative adjectives. Can readers recover the discovery and why the next comparison matters? If a section answers a different question, give it a distinct role or move it. Where an aggregate advantage drives the headline, check which observations account for it and whether the comparison distinguishes the claimed explanation from a change of objective, conditions or eligibility. Keep relevant exceptions visible.
 
 The accepted plan is a baseline for section drafting, not automatic acceptance of future prose. Hand Results production to [manuscript-results](../../manuscript-results/SKILL.md) and visual planning to [manuscript-figures](../../manuscript-figures/SKILL.md). Preserve accepted decisions, author-requested writing order and unresolved facts. Reopen a finding, drawback, conclusion, order or comparison only when new evidence or dependent changes materially affect it, under the selected mode.
 
