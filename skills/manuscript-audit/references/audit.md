@@ -2,6 +2,28 @@
 
 Use for requested audits and checks justified by the edit. A paragraph polish needs targeted verification; it does not automatically trigger a complete forensic audit or independent peer-review exercise. An audit-only request remains read-only. Follow the confirmed mode for consequential decisions and preserve the authorized scope.
 
+## First-draft evaluation
+
+Use this only to measure editing effort or compare writing procedures. Keep the evidence in the private review record. A routine edit needs no scorecard.
+
+**Fix the sample first.** Use one requested deliverable and its first complete response as a unit. A title and abstract requested together count once. Preserve the source, constraints, prior decisions and first response. Include successes. Repeated comments about one delivery are evidence about that unit. A new objective or new data start a different task. Keep unresolved cases visible. Never infer an acceptance rate from selected complaints.
+
+**Read without version labels.** Recover what a reader could conclude, then check the source and instructions. For each necessary repair quote the earliest affected words and state what must change. Equivalent supported expressions pass.
+
+| Code | Observable reason to return the text |
+|---|---|
+| H | Correct a material misstatement, misattribution, change of unit or scope, or unauthorized change to protected text. |
+| Q | Restore the intended question or contribution displaced by a different one. |
+| E | Restore decisive evidence, a comparison, condition or cost needed to interpret the answer. |
+| C | Restore a premise or resolve a reference that prevents the reader from following adjacent claims. Identify the gap. |
+| L | Recast two or more sentences for pervasive problems with academic language. Cite the sentences. |
+| F | Fix a missed output requirement such as length or format. |
+| P | Make a local improvement to the wording without changing the argument. Specify the edit. |
+
+**Count once per delivery.** Report the fraction needing none of H, Q, E, C or L, and separately the fraction needing no changes at all. Give numerators, denominators and pending reviews. For a live record count only explicit author dispositions toward author acceptance and report how many deliveries received a disposition. Track recurrence only where the same earlier objection was applicable and available. Record its original meaning and whether it returned. Separate author decisions, independent editorial estimates and self-checks.
+
+**Compare like with like.** Freeze cases, success criteria and stopping rule before drafting. Use identical inputs, hide keys and keep unseen transfer cases separate from known failures. Pair by task and report gains, losses, ties and new errors. Preserve disagreements. For a proposed change require no new H or F cases, no decline on unseen cases and more deliveries free of major rework. On a tie require more unchanged-ready deliveries without any new major failure. Retain the current procedure otherwise. If using a direct-writing control, reject a candidate that trails it on major rework. A used holdout becomes a regression case. Address the recurring cause at its source and test the next change on fresh material.
+
 ## Whole-manuscript structure and paragraph audit
 
 For a full audit or substantive whole-manuscript revision, first read the manuscript as presented to its audience. Before consulting internal explanations, restate the main answer and point to the passage or display that warrants it. Where another reading would change the conclusion, identify the first misleading phrase or missing premise. Keep author notes and expected findings out of the first reading.

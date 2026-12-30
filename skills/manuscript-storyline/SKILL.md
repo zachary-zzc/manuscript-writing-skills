@@ -5,6 +5,4 @@ description: "Frame a scientific contribution, assess competing explanations or 
 
 # Manuscript Storyline
 
-Use the [shared Academic Writing rules](../manuscript-workflow/references/contract.md) once for this task. Read [planning](references/planning.md) and the relevant [literature guidance](../manuscript-workflow/references/literature.md). Compare what readers knew with the conclusions the actual work adds. Preserve contrary findings. Recommend an argument, decisive comparisons, order, main/SI allocation and unresolved dependencies at the requested scale.
-
-For full drafting this owns H1–H4 after [H0](../manuscript-workflow/references/workflow.md#intake-and-dependencies). Use the agreed review points. Approval of an outline covers only the outline.
+Use the [shared workflow](../manuscript-workflow/references/contract.md) once. If the author asks what the study says, explain the current argument in ordinary language. Distinguish it from any proposed change in emphasis. When the central claim is in question, test it with [the relevant part of planning](references/planning.md#discovery-and-argument-checkpoints). Use the complete H1–H4 record only for full production.

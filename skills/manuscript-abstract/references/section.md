@@ -1,17 +1,11 @@
 ### Title
 
-Identify the subject, meaningful advance and actual scope directly. Prefer a concrete action to vague promises. Avoid promotional claims, unexplained labels and the routine colon-title template. Do not elevate a tentative hypothesis into a validated mechanism or foreground a secondary engineering property over the accepted contribution.
-
-**Gate:** each substantive title claim maps to decisive evidence; the title agrees with the Abstract and Results. Length limits follow the actual target.
+Name the scientific problem and the specific contribution in conventional disciplinary terms. Match the scope of the central comparison. Check the title against the evidence a reader would expect to find. Avoid a question for the reader, an isolated example or an inventory of techniques. Respect venue limits.
 
 ### Abstract
 
-For full research-manuscript drafts, the author's default is an Abstract of **more than 200 words**. Develop the problem, study approach, central result, decisive evidence and supported implication sufficiently to meet this length without filler or a catalogue of secondary analyses. A later explicit author instruction can set a different length. If a binding submission format conflicts, identify the conflict and distinguish the full working draft from an expressly requested submission-length version; do not silently substitute a shorter generic journal default.
+For a substantive draft use the [shared process](../../manuscript-workflow/references/contract.md#write-for-the-reader) on the whole study. Start the working text with the sentences that will report the main findings. Choose [direct evidence](../../manuscript-workflow/references/release-narrative-rules.md#hard-rules) for each part from the Results and displays. For an overall claim use the overall comparison and its consequence under matching conditions. Preserve material variation and coequal results. Resolve any mismatch between the author's emphasis and the evidence before writing the opening.
 
-Build one continuous argument from background and problem to contribution, principal findings and significance. A single paragraph is the default for a research article when compatible with its format. Provide enough problem context before scores. Avoid an architecture catalogue, abrupt topic switching and unexplained evaluation jargon.
+Now put the problem first in direct academic language. Show what depends on resolving it. Explain how the study addresses it and why the findings belong together. Keep the main result sentences when integrating the approach and interpretation. Remove an illustrative case before sacrificing the central comparison. Check literature claims.
 
-Select concrete results that establish central claims, identifying the measured object, metric and comparison where quantitative. Avoid both vague success statements and an inventory of numbers. Distinguish reconstruction or verification of known analyses from question-driven investigation, and separate studies whose juxtaposition could imply one discovery pipeline. Where human intervention is an actual study condition contributing to a headline result, identify that role. Omit fine-grained validation procedures unless they are the headline innovation. Mention resource scale only when essential to the present contribution, with credit intact. Include a boundary here when the headline would otherwise mislead, not every implementation constraint.
-
-For the headline comparison, check which observations account for the effect and which do not. If readers could mistake a measured intermediate outcome for a different real-world benefit, name the actual outcome in the title or Abstract. State the central result and its material cost together when both determine the conclusion.
-
-**Gate:** a nonspecialist can explain the need, advance and strongest evidence without opening Methods. Every headline number and conclusion agrees with the body.
+Read only the title, opening and main result sentences together. Do they tell the same story without help from the rest of the paper? Correct any change of subject, scale or outcome. Use one paragraph for an unstructured research abstract. Follow the requested format and [full-draft length preference](../../manuscript-workflow/references/writing-style.md#length-for-full-research-drafts).

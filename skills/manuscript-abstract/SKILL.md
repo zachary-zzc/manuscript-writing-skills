@@ -5,4 +5,4 @@ description: "Write or revise a scientific title or Abstract against the manuscr
 
 # Manuscript Abstract and title
 
-Use the [shared Academic Writing rules](../manuscript-workflow/references/contract.md) once for this task. Read [title and Abstract](references/section.md). Match the question, decisive comparison, contribution and scope to the body. Check headline numbers against their defining Methods and displays. In a full draft, finalize at H11 after the body and SI stabilize.
+Use the [shared workflow](../manuscript-workflow/references/contract.md) once. A wording edit stays local. For a new or substantively revised title or abstract, test the claim against the primary evidence and apply [title and abstract guidance](references/section.md). A request for one item does not expand to the other. Finalize both at H11 in full production.

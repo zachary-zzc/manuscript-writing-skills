@@ -1,8 +1,8 @@
 ---
 name: manuscript-polishing
-description: "Edit or translate a scientific excerpt while preserving meaning and evidence. For named sections use their section guidance."
+description: "Edit or translate a scientific excerpt while preserving meaning and evidence. Includes wording-only changes within named sections."
 ---
 
 # Manuscript Polishing
 
-Use the [shared Academic Writing rules](../manuscript-workflow/references/contract.md) once for this task. Check the intended meaning, current wording, transitions and relevant sources. Resolve gaps in reasoning before editing the language. Preserve numbers, formal notation, method credit, citations, scope and qualifications through translation. Read the replacement with both neighbours. Return the requested prose and flag any consequential uncertainty.
+Use the [shared workflow](../manuscript-workflow/references/contract.md) once. Edit the requested passage directly, including in named sections. Preserve the scientific meaning, terminology, numbers, notation, citations, credit and material qualifications. Verify both edges of the change. If the problem concerns the argument, diagnose the specific gap before changing any meaning. Flag substantive repairs outside scope.

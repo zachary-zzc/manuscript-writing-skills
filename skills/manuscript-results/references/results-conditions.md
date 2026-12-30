@@ -14,6 +14,10 @@ Use this reference only for study types actually present in the manuscript. Read
 
 ## Measured quantities and scored outcomes
 
+For a direct comparison, describe each shared endpoint once. Use the same documented scoring criteria, unit of analysis, eligibility and denominator rules, treatment of missing observations, and aggregation for every method evaluated on that endpoint. The number of eligible observations can differ under a common rule. Carry the verified definition through the Methods, Results, figures, tables and Supplementary Information in scope.
+
+Before editing a comparison, trace what the evaluator judged and how the recorded decisions entered the metric. Differences in prompt wording, response format or score encoding alone do not establish different evaluation criteria. When the criteria or calculations actually differed, describe the difference and qualify the comparison. If the protocol, scoring records and author's account disagree on a point that affects interpretation, confirm that point with the author before revising the claim.
+
 **Prerequisite:** the reported claim is quantitative. Use the relevant quantities, units, denominators, direction, aggregation and comparison conditions. This section does not require numerical support for qualitative themes, theoretical arguments or proofs; support those with the appropriate observations, sources or reasoning.
 
 For data-based comparisons, state whether inputs were supplied or independently selected when that distinction affects interpretation. Distinguish retrieved, eligible, retained and analysed records and attach each result to the subset that produced it. Keep measurements, annotation assignments, unique objects and grouped objects separate. Shared research outlines do not establish matched datasets. In a study without datasets or cohorts, do not introduce those concepts.

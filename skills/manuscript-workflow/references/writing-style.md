@@ -1,16 +1,10 @@
 # Personal manuscript writing quality
 
-Apply these rules at the requested scale, in every interaction mode and language. The confirmed mode governs human checkpoints. A paragraph edit does not require rebuilding the paper. Reuse the accepted storyline, terminology, factual basis and author decisions. Current, scoped author instructions and verified target requirements take precedence over defaults.
-
-Resolve the scientific question and any missing logical step before judging tone. Apply the [editorial guidance](release-narrative-rules.md) to the contribution and the actual comparison.
+Consult the relevant preference for new prose. Use the specialist checks below only for a question they resolve. The [shared workflow](contract.md#write-for-the-reader) governs the argument.
 
 ## Establish the scientific story
 
-Build the argument from the research question, a real unresolved problem, the demonstrated contribution, ordered findings and integrated implication. Distinguish a methodological advance, an empirical finding, a theoretical result and a resource contribution. An architecture diagram, activity list or large dataset does not by itself establish scientific utility.
-
-Maintain a compact problem–contribution–evidence map. Each Results subsection must advance that argument through a distinct finding, necessary support or material boundary, with its question and role clear. Order findings by scientific dependency and importance. Do not let software components, the chronology of experiments or available plots dictate the narrative.
-
-Exercise scientific judgment rather than merely polishing the author's suggested interpretation. Treat author-suggested explanations and earlier assistant drafts as hypotheses to assess, not as evidence. Verify substantive empirical and technical assertions before presenting them, including background concepts, resource descriptions, mechanisms and motivating drawbacks; place primary-source citations at the claims they support. Distinguish reported findings from inferences based on them, and qualify or omit unsupported assertions. Check counterexamples, the relevant scope or version, and existing mitigations before generalising a limitation. Attribute existing resources, tools and released models accurately. Integration can be an advance without implying that every ingredient is new.
+Use the [current explanation](../../manuscript-storyline/references/planning.md#maintain-one-storyline-sheet). Check the scientific assertion before choosing the verb. Test proposed interpretations against primary evidence, counterexamples, actual versions and existing mitigations. Attribute methods, tools, data and released models accurately. Integration can contribute something new even when the ingredients are established.
 
 Maintain the [terminology table](paragraph-review.md#1-terminology-table) for important concepts, with the scope appropriate to the task. Prefer established, precise terms; introduce a new term only when it names a necessary distinction, and explain its scientific purpose and defining properties at first use. Do not select labels that imply unverified capabilities or vary technical terms for lexical variety. Keep actual actors, methods and evaluated objects distinct; researcher, model, agent, expert, evaluator and execution environment are relevant only where present. Prefer full wording for short terms, especially two-word phrases; write “knowledge graph” in full rather than introducing “KG.” Introduce other abbreviations only when they materially improve readability and are familiar to the intended audience or defined at first use. Preserve conventional scientific abbreviations, exact names, quotations and formal notation where expansion would be inappropriate.
 
@@ -18,19 +12,31 @@ Identify the role of a cited study or method, preserving actual bibliographic ci
 
 ## Keep wording aligned with contribution scope
 
-Check every word, phrase and sentence for the scope it conveys, especially in the Introduction and Abstract. Align research-field labels, activities, objectives and claims with the accepted central idea, actual contribution and supporting evidence. Distinguish the broader motivating context, the intended contribution, illustrative applications and conclusions established by particular results. Prevent wording from expanding a contribution into a broader field or reducing it to a few examples. A demonstration does not establish unrestricted generality, and an example does not define the full contribution unless the study is explicitly limited to it.
+Distinguish field context, the intended contribution, an illustration and the conclusion a particular result supports. Explain how a narrow example bears on the larger question. Keep the claim within what was measured. A model prediction can identify a candidate. Calling the candidate confirmed requires additional evidence. Check the [actual wording in context](paragraph-review.md#3-sentence-continuity).
 
-Broader background and narrower examples or result statements are appropriate when their roles and relationship to the central argument are clear. Mark examples as illustrative when needed; retain narrower evidence boundaries for individual results. Do not repair accidental narrowing by making an unsupported capability claim. Scope concordance concerns meaning, not identical wording in every sentence. Apply the [sentence-level scope audit](paragraph-review.md#3-sentence-continuity) before stylistic polishing and repeat it on the final replacement; fluent phrasing and consistent terminology alone do not establish concordance.
+Write the direction and object of a comparison explicitly. “More stable” needs a defined measure of stability. State what varied less and under which conditions. Use “statistically significant” only with the relevant inferential support. Report a descriptive difference directly when that is the evidence. Association alone cannot establish agreement, accuracy, reliability or causation. Qualitative findings and proofs need their own appropriate support.
+
+Use the recorded endpoint. A composite pass rate may answer a different question from accuracy. For assessed outcomes identify the assessor, object and scale needed to interpret the judgment. Preserve subjective measures and original criterion labels. Give readers the necessary definition near the result and detailed procedures in Methods or supporting material.
 
 ## Write direct academic prose
 
-Make the subject, action, object and comparison understandable on first reading. Prefer familiar, precise words to dense nominal phrases or rare vocabulary. Give each sentence one principal point and each paragraph one scientific job. Develop the argument through evidence, comparison, explanation or qualification, avoiding both overloaded sentences and fragmented sequences of tiny paragraphs. Apply the [paragraph and sentence continuity checks](paragraph-review.md#2-paragraph-reverse-outline) to expose missing premises, ambiguous referents and silent changes of scope before polishing transitions.
+Make the subject, action, object and comparison clear on first reading. Keep explanatory clauses and purposeful repetition when they let the reader follow an inference. Join fragments that split a single thought. Preserve separate claims that need different evidence.
 
 Unpack unfamiliar noun stacks and newly coined compounds when their relationships are unclear. State what modifies, measures or acts on what. Keep the actor, action and object close enough to follow without holding several intervening clauses in memory; move or split deeply embedded clauses where that helps. Prefer a familiar literal verb to an unclear metaphor or a verb newly formed from a noun. Preserve established terminology, exact formal names, quotations, necessary technical detail and uncertainty; explain an unfamiliar term rather than replacing a precise distinction with a vague word.
 
 Retain words that make the reasoning and syntax explicit. In English, words such as “that,” “which” and “because,” and repetition of an established referent, can make a passage easier to follow when omission would obscure the relationship. Use them where justified by the meaning, not as a formula; apply the equivalent judgment in other languages. These are contextual editing choices, not universal word bans or fixed sentence-length limits. Check understanding through the [reader paraphrase check](paragraph-review.md#3-sentence-continuity).
 
-Source note: [arXiv:2610.29162v1](https://arxiv.org/html/2610.29162v1) examines linguistic proxies and a small proof-of-concept length-penalty experiment; it does not directly test human comprehension or prompting interventions. The guidance here is an editorial adaptation, not a validated treatment. Evaluate each revision against its meaning and evidence, not a proxy score alone.
+[The source study](https://arxiv.org/html/2610.29162v1) examines linguistic proxies and a small length-penalty experiment. It did not directly test comprehension or prompting interventions. The guidance is an editorial adaptation.
+
+## Author preferences
+
+### Length for full research drafts
+
+For the author's full working draft, write an Abstract of **more than 200 words** and an Introduction of **4–5 substantial paragraphs totalling more than 800 words**. Count section prose, excluding headings, markup, captions and references. Verify both word totals and the Introduction paragraph count on the actual draft. For a full Results subsection only, see the [Results requirement](../../manuscript-results/references/section.md#results-evidence-and-synthesis).
+
+Apply these defaults only to the corresponding full research draft. A local edit, illustrative passage or explanation has its own scope. Follow a later explicit instruction. Where a binding format conflicts, identify the conflict and distinguish the working version from any requested submission-length version. Give the reasoning and evidence room to develop. Report a real evidence gap instead of padding or silently shortening.
+
+### Punctuation and sentence patterns
 
 Do not use a statement-then-colon pattern in manuscript narrative, whether the lead-in is a label, a complete assertion or a generic interpretation (for example, “Genus-specific evaluation revealed substantial differences: F1 was ...”). State results directly in complete sentences and integrate necessary interpretation without a colon-led restatement. Avoid habitual em dashes, colon splices and stacked punctuation. Preserve punctuation that belongs to exact titles, identifiers, ratios, notation, quotations or structured fields.
 
@@ -40,9 +46,7 @@ Avoid repeated AI transitions such as “Together, these results,” “Taken to
 
 Apply author comments about scenario, emphasis and structure to the scientific narrative without reproducing drafting instructions or conversational framing in the manuscript. Describe concrete actors, scientific operations and objects. Make comparative and additive expressions explicit: identify what was added and relative to which analysis or condition.
 
-When presenting a substantive scientific result or recapping an evaluated comparison, lead with the strongest supported conclusion and explain what the decisive observations or numbers mean for that conclusion. Name the assessed object, relevant comparison and scope; place interpretation beside its supporting evidence rather than leaving the reader to infer meaning from a list of values. Match the conclusion to the measurement: association or consistency alone does not establish agreement, accuracy, reliability or causation. Do not force an additional interpretation onto every descriptive number. Do not substitute evaluative words such as “greater” or “deeper” for evidence. Select support appropriate to the study; qualitative and theoretical findings do not require invented numerical scores.
-
-Use operationally defined outcomes rather than unqualified evaluative labels such as “satisfactory,” “good” or “high quality.” For assessed outcomes, identify the evaluator, what was scored and the decision rule or scale needed to interpret the result. Do not replace a recorded endpoint with vague “quality criteria,” or relabel a composite pass rate as accuracy. Preserve explicitly defined subjective measures and exact rubric labels, attributing their judgements to the assessor. State the minimum necessary definition near the result and place detailed scoring procedures in Methods or supporting material.
+### Word choices
 
 In newly written manuscript prose, avoid the author's rejected wording “using,” “scientific reporting,” “backbone,” “copies” and vague “per system.” Rewrite the actual operation, model, object or condition. Inspect context instead of global string replacement. Preserve faithful quotations, technical names, code, instrument wording and indispensable mathematical meanings.
 
@@ -58,18 +62,7 @@ Prefer “average” in ordinary prose when accurate. Preserve arithmetic versus
 
 ## Remove defensive writing without hiding boundaries
 
-Use the [defensive-writing audit](release-narrative-rules.md#mandatory-defensive-writing-audit) at the requested scope.
-
-State supported findings confidently and proportionately. Avoid unsolicited declarations about what the authors are not claiming, not attempting or not intending. Do not add generic warnings merely because the work involves AI, prediction or computation. Every stated constraint needs a verified design choice, missing measurement, observed failure or specific uncertainty.
-
-For each qualification, ask four questions.
-
-1. What source establishes it?
-2. Which exact claim becomes misleading if it disappears?
-3. Does it add a distinct boundary or repeat one already stated?
-4. Does the reader need it here, or would Methods, SI or one Discussion passage suffice?
-
-Delete unsupported or redundant caveats. Place interpretation-changing boundaries beside the affected claim or metric. Keep procedural detail in Methods, SI or Discussion when those locations preserve the necessary interpretation. A Results paragraph should normally conclude with its supported scientific meaning rather than an unrelated validation caveat; retain a qualification as the conclusion when the boundary itself is the finding. Preserve material negative findings and discrepancies. Keep required reproducibility, ethics and reporting information in an appropriate required location. Detailed rebuttal reasoning belongs in SI or correspondence unless essential to understanding the result. Do not explain an explanation repeatedly.
+Read the claim without the qualification. Which precise conclusion about the subjects, conditions, comparison, uncertainty or causal force would change? Keep the shortest accurate condition next to the affected claim. If a boundary is the finding, state it directly. Drop unsupported warnings, generic self-criticism and repeated disclaimers. Use [the role of the material](release-narrative-rules.md#hard-rules) to place necessary details. A study type alone never warrants a warning.
 
 Treat “only,” “merely,” “rather than,” “cannot,” “does not establish” and defensive contrasts as inspection flags, not automatic errors. Retain a distinction when it prevents a real misinterpretation. Choose “shows” or “demonstrates” for direct evidence, “supports” or “suggests” for a justified but indirect inference, and “may” or “could” for an unverified possibility. One calibrated verb is normally enough. Avoid hedge stacks such as “may perhaps suggest.”
 
@@ -93,14 +86,6 @@ Verify references against the exact claim, strength and source actually read. Pr
 
 ## Final necessity filter
 
-Scientific accuracy, a clear storyline and complete reasoning take priority over concision. Establish each paragraph's argument, the links between its sentences and its role in the whole manuscript before shortening it. Within the requested review scope, require every paragraph, sentence, phrase and word to serve that reasoning; this is a test of contribution, not a requirement to minimise length. Apply it especially to the Introduction, Abstract and Results. Accuracy, topical relevance, fluent wording or an accompanying citation alone does not justify inclusion.
-
-Aim for concise explanation, not minimum length. Fewer words, shorter sentences and familiar vocabulary do not by themselves establish comprehension.
-
-During drafting and final review, apply a deletion or compression test: what necessary meaning, evidence, logical connection or precision would be lost if this expression disappeared? Delete or merge only when the argument remains equally clear and adequately supported; relocate material needed elsewhere. Retain explanatory steps, explicit transitions and purposeful repetition of established terms when they help the reader follow the reasoning. Remove repeated premises, generic mechanism restatements, method name-dropping and transitions only when they add no scientific or connective value. Before adding material, check whether existing text already fulfils its function. Check expressions in context; a separate ledger entry for every passing word is unnecessary.
-
-Allocate any supplied or verified word budget according to scientific importance; do not invent section quotas. Preserve essential premises, conclusion-changing evidence, method credit, citations and qualifications that determine interpretation, including negative findings. Retain words needed for grammatical clarity and coherent transitions. Compression must not create missing premises, telegraphic fragments or overloaded sentences. Re-read the revised paragraph and its boundaries against the earlier accepted argument. If shortening weakens the storyline, obscures a logical step or makes the reader reconstruct omitted reasoning, restore or rewrite the needed explanation rather than prefer the shorter version.
-
-After revision, recheck affected terms, numbers, claims, Methods, legends and SI; expand only when new discrepancies warrant it. Keep unsupported, unassessed and verified states distinct. Compilation, numerical reproduction, scientific support, visual quality and venue compliance are separate achievements.
+Before shortening, ask what fact, logical step, grammatical cue or precision a deletion would cost. Do this in context down to the phrase or word. Remove duplication only if understanding and support survive. Spend the available space on the most consequential evidence. Preserve citations, method credit, important exceptions and necessary links even when they need an extra sentence. Recheck the [replacement in context](paragraph-review.md#3-sentence-continuity) and any affected claims or displays.
 
 Selected additions adapted and rewritten from Nature guidance; see [integration provenance](nature-integration.md).

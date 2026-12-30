@@ -12,6 +12,12 @@ Choose sources for relevance and evidential value. Do not restrict the default s
 
 Deduplicate by verified identifiers and bibliographic identity, then inspect ambiguous title/author matches. Link preprints, corrections and final publications without counting them as independent evidence; preserve the version actually inspected. Do not merge distinct studies merely because titles or authors resemble one another. Keep foundational work when recent-date filtering would otherwise remove it.
 
+## Learn from published writing
+
+When the author requests published models or disciplinary phrasing remains a problem, inspect a passage from a paper with a similar question and audience. Reuse available verified examples first. Identify what the reader already understands, which difficulty motivates the next sentence, and how the authors make a result answer that difficulty. Compare a second example if the choice is unclear. Keep the source and location with the working evidence.
+
+Apply one concrete choice where this draft needs it. For instance, explain what the existing comparison settles before asking which alternative remains possible. Reread the passage to see whether the choice removes the original ambiguity. Use established terminology and write original sentences. An abstract can illustrate a transition. Claims about prior capabilities, omissions or novelty require the [scientific search](#search-the-scientific-question) and evidence for that precise claim.
+
 ## Judge support separately from identity
 
 For each consequential claim, retain its source, inspected location/version and a short reason for the support assessment. Use these categories when they clarify a disputed or uncertain citation:

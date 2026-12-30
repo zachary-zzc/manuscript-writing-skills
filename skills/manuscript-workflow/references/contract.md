@@ -1,38 +1,33 @@
 # Shared manuscript contract
 
-All Academic Writing routes use these decisions once per continuing task. Reuse the confirmed scope, language, review mode and protected material. Work from the current manuscript and its actual sources.
-
 ## Scope and evidence
 
-Start with what the reader should be able to decide. Establish in ordinary language what was uncertain, what comparison or reasoning changes the answer and where that answer holds. Distinguish a finding from the work that enabled it. Preserve equally important findings and results that count against the interpretation. Apply only guidance relevant to the study.
+Use the current source and the author's request. Preserve protected text and decisions. Read widely enough to understand the work. Edit only the authorized span. For Nature targets use the [applicable journal guidance](nature-integration.md#active-routing-map) and verify venue rules. [Confirm or reuse the review mode](#confirm-the-mode-once) for substantive work. For a whole-paper diagnosis or rewrite, [read the audience version first](../../manuscript-audit/references/audit.md#whole-manuscript-structure-and-paragraph-audit) before consulting private explanations.
 
-For a full audit or major rewrite, [read the audience version first](../../manuscript-audit/references/audit.md#whole-manuscript-structure-and-paragraph-audit). Isolate that reading from private notes and expected answers. Audit-only work stays read-only.
-
-For bounded work, keep the accepted argument and unaffected material intact. Read as widely as the judgment needs and edit only the authorized span. For a change in meaning or interpretation, recover the paper's question, this passage's role and the reason for any relevant author decision. Follow the claim to its current source, the method that defines the outcome and the decisive comparison or panel, as applicable. Use the [existing record](workflow-state.md#recover-one-current-state) or supplied context to locate them. Check the actual passages, including after a version change. If they conflict, identify the discrepancy and hold only the disputed assertion. A typo needs no such review.
-
-When the evidence changes the answer, trace it back to the affected question and forward to the title, text, displays and SI that depend on it. Revisit [the argument](../../manuscript-storyline/references/planning.md) if the contribution changes. Leave unaffected decisions intact and list any repair outside the authorized scope. For whole-paper work use [the production sequence](workflow.md).
-
-When an older section shortcut is invoked for a task that actually spans the paper, use the [whole-paper route](../SKILL.md#decide-the-next-step). Keep an ordinary section request with its owner. Refer back to this contract only when a decision changes.
-
-## Decisions and feedback
-
-Answer a question before treating it as an edit request. Apply explicit preferences within scope. For a disputed interpretation, check what could overturn it. Would the same evidence support the same judgment if the author favoured the opposite answer? Say what the evidence warrants and what changed your view, if anything. When a decision matters across drafts, retain its meaning, reason, scope and source in the existing record. Recheck that meaning after rewording.
-
-For a clarity question first read the passage with just its visible context. Where does the reader have to guess? Compare that reading to the intended meaning and its evidence. Supply a missing explanation from the evidence, move a definition earlier, or narrow an unsupported inference. A first-hand account can correct a mistaken assumption. Check the relevant records before describing the process. Matching values, default settings or a current script alone cannot establish what a person saw or did.
+- **Question or assessment.** Answer from evidence. A challenge alone does not authorize a rewrite. An audit stays read-only.
+- **Wording, translation or correction.** Preserve meaning, units and conditions. Check both edges in context and apply the relevant [author preferences](writing-style.md#author-preferences). Read a standalone answer in isolation too. Keep the comparison, cost or exception that changes its meaning. Stop there if the claim and purpose are intact.
+- **Draft or reconsider an argument.** Use the process below at the scale of the request. A plan ends with advice. For a whole paper follow the [production sequence](workflow.md).
 
 ## Write for the reader
 
-For manuscript prose, use the relevant [writing preferences](writing-style.md) and [paragraph checks](paragraph-review.md). For a named section follow its specific guidance. Use these checks internally for routine edits. A mechanical correction calls for just the affected checks. For Nature targets consult the [relevant journal references](nature-integration.md#active-routing-map). Check binding rules against the current venue. A request for explanation alone needs no prose audit.
+**Start with the evidence the author wants explained.** Recover the author's question, the clearest agreed explanation and earlier objections. Read the underlying results, not just the existing narrative. For a requested change of emphasis [compare alternatives](../../manuscript-storyline/references/planning.md#discovery-and-argument-checkpoints). Use the following checks privately at the requested scale.
 
-Read the revision in context. What necessary premise, comparison or exception disappeared? What new assertion needs proof? Repair both kinds of drift. Keep internal reasoning, author instructions and change logs outside reader-facing prose. Deliver the requested text or answer first. Surface decisions and gaps in proportion to their consequences.
+1. **Choose the answer.** Write the shortest complete answer to that exact question from the source. For a question of magnitude, give the size of the difference against the relevant alternative and its cost where material. For a question of explanation, state which observation distinguishes the interpretations. If an answer is unavailable, give the strongest supported finding and identify the remaining uncertainty. Keep an introduction's findings private when the reader should see only the question.
+2. **Keep the evidence intact.** Lift each essential quantity together with the exact noun it counts, its denominator, comparator and condition into the working draft. Keep that noun through editing. A count of records does not establish a count of distinct entities without evidence of a one-to-one correspondence. For qualitative claims preserve the actor, object and basis of the inference. Attribute assessments to those who made them.
+3. **Edit the explanation into prose.** Explain why the question arose and how the comparison resolves it. State what the next result adds or changes before introducing secondary detail. Use [author preferences](writing-style.md#author-preferences). Read each adjacent pair. Restore the specific missing premise, name an ambiguous referent or move a definition to first use. Keep familiar technical terms and the simple connections that made the explanation clear.
+4. **Test the actual text.** Point to the sentence that delivers the answer from step 1 where the genre calls for it. Could the key evidence be true while this wording is false? Check the count nouns, conditions, scope and attribution against their sources. Test the original objection and both edges of a local edit. [Repair and retest](#decisions-and-feedback) only the failed part.
 
-**When the deliverable is a single sentence**, read it on its own as well as in place. The reader will not see the chat. Can they tell what improved, at what cost and which conclusion remains uncertain? If several outcomes determine a decision, name each outcome in the sentence and say how the evidence bears on it. Replace a collective verdict with the actual finding. Keep this check internal and apply only the parts that matter.
+## Decisions and feedback
+
+Treat a failed self-check as an objection to the draft. For recurring feedback, recover the [original concern and last useful wording](workflow-state.md#restore-a-specific-judgment). Separate the author's goal from a proposed fix. Keep the goal, protected choices and scope across attempts. Identify a concrete misreading or missing inference. Test the author's factual premise independently. A preference guides expression. For contested facts, check records and counterevidence. Correct errors without automatic agreement. When sources conflict, hold only the disputed claim. Where an agreed emphasis conflicts with the draft, follow the supported emphasis and flag consequential changes outside scope.
+
+1. **Locate the cause.** For an ambiguous term, inspect its first use. A missing step belongs with the paragraph that establishes it. A mismatch between a promise and its evidence belongs with the section or paper's argument. Check the source of a disputed result before rephrasing it.
+2. **Repair at that level.** Keep what works. If a local rewrite would preserve a deeper error, first resolve the containing paragraph, section or paper’s claim. Read beyond scope as necessary. Respect the edit boundary. Report dependencies outside it. For persistent gaps use the [sentence and paragraph checks](paragraph-review.md#3-sentence-continuity).
+3. **Check the result.** Revisit the affected passages in context, back down to the original sentence or section. Test the original objection and earlier fixes. Reject an edit that merely trades one failure for another. Repeat for a distinct failure or new evidence. If the same defect survives, change the level of repair or reconsider the evidence once. If still unresolved, keep the strongest supported version and identify the missing fact or decision. Do not cycle through paraphrases.
 
 ## Shared evaluation criteria and metrics
 
-For a direct comparison, describe each shared endpoint once. Use the same documented scoring criteria, unit of analysis, eligibility and denominator rules, treatment of missing observations, and aggregation for every method evaluated on that endpoint. The number of eligible observations can differ under a common rule. Carry the verified definition through the Methods, Results, figures, tables and Supplementary Information in scope.
-
-Before editing a comparison, trace what the evaluator judged and how the recorded decisions entered the metric. Differences in prompt wording, response format or score encoding alone do not establish different evaluation criteria. When the criteria or calculations actually differed, describe the difference and qualify the comparison. If the protocol, scoring records and author's account disagree on a point that affects interpretation, confirm that point with the author before revising the claim.
+Verify claims against the defining procedures, sources and displays. A change of unit needs evidence that the units correspond. For universal claims and claims of necessity or absence, check for counterexamples beyond the highlighted subset. For a direct comparison check whether each common endpoint has the same meaning and calculation across methods. Carry that definition and any material differences through the affected text and displays. For measured or scored outcomes use the [comparison checks](../../manuscript-results/references/results-conditions.md#measured-quantities-and-scored-outcomes).
 
 ## Confirm the mode once
 
@@ -40,7 +35,7 @@ For substantive work on a new manuscript, revision or review, reuse an explicit 
 
 - **Easy** completes authorized work autonomously. Record choices as agent-selected. Skip ordinary approval and learning questions.
 - **Normal** groups consequential scientific and presentation choices for review, including each substantive Results unit. Handle routine edits autonomously.
-- **Expert** previews a complete section and reviews by paragraph, panel or agreed batch. Continue from the last agreed point. Showing a draft does not approve the rest.
+- **Expert** previews the requested section and follows its stage-specific review unit or agreed batch. Continue from the last agreed point. Showing a draft does not approve the rest.
 
 A switch affects future review. A local instruction changes only that step. All modes share scientific standards and applicable verification. Mode names imply nothing about participants or methods.
 
@@ -56,4 +51,4 @@ Follow the [Expert preview procedure](workflow.md#whole-section-preview-and-para
 
 Keep [one project record](workflow-state.md#recover-one-current-state) for sustained work. Approval, file application, synchronization and external submission each depend on their own scope and evidence. Preserve original records, evaluated materials, protected text and submission history. Writing alone never authorizes new experiments, changes to historical data or external submission.
 
-Reconcile affected claims, sources, figures and citations. For a saved manuscript change, rebuild affected outputs from the changed source when tools are available and inspect the new rendering. Mark unavailable or stale checks open. A conversation-only edit needs no build. Report missing checks honestly. A complete package requires every applicable check to pass and all necessary review to be resolved. Verified portions can be delivered separately.
+Reconcile affected claims, sources, figures and citations. Deliver the requested answer first. Distinguish a self-check from an external reading. Surface missing evidence and consequences outside scope separately from the prose. For a saved manuscript change, rebuild affected outputs from the changed source when tools are available and inspect the new rendering. Mark unavailable or stale checks open. A conversation-only edit needs no build. Report missing checks honestly. A complete package requires every applicable check to pass and all necessary review to be resolved. Verified portions can be delivered separately.

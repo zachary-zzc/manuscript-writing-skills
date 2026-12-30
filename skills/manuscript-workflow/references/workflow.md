@@ -1,8 +1,6 @@
 # Whole-manuscript coordination
 
-For current-state assessment, resuming work or selecting the next action, use [workflow-state.md](workflow-state.md). For new or full-manuscript work, H0–H12 define mandatory dependency gates. Preparation may run in parallel where prerequisites allow, but no applicable gate may be silently skipped.
-
-Read this guide for a complete manuscript or revision spanning sections. For a bounded section task, use the corresponding shortcut with the same shared rules. The coordinator selects the next owner; the shared contract controls review and evidence boundaries.
+For whole-paper production use the [current version and decisions](workflow-state.md) and complete every applicable dependency below. Section-only work needs just the relevant dependencies.
 
 ## Confirm the mode once
 
@@ -19,7 +17,7 @@ For a new paper, complete draft or substantial restructuring, establish H0 befor
 5. A visual and SI allocation scaffold showing which claims may require main displays, supplementary displays or an evidence-based N/A decision.
 6. An output/package plan covering the expected main text, SI, references, figures, source files and compiled outputs.
 
-A mandatory BLOCKED item prevents complete-prose drafting for that dependency. Produce only a dependency diagnosis, framework scaffold or explicitly provisional artifact until it is resolved. H1–H4 must then complete the framework record, term table, claim–evidence map and Results architecture before H5–H7 figure-linked Results production begins. A complete manuscript requires every applicable H0–H12 gate, with no silent omission. The interaction mode changes review granularity and never waives this gate.
+Hold only work that requires a missing input. Label provisional material. If the template is unknown, continue supported scientific drafting and leave venue formatting provisional. Resolve all applicable H0 dependencies for final production.
 
 ## New manuscript: H0–H12
 
@@ -27,11 +25,11 @@ Follow the order below for a full research manuscript, preserving documented art
 
 | Checkpoint | Artifact and decision |
 |---|---|
-| **H0 Intake and dependency gate** | Lock article type, target/format/template, authoritative evidence inventory, interaction mode, framework-record scaffold, term-table scaffold, claim–source ledger scaffold, visual/SI allocation scaffold and output/package plan. Mark each item PASS, BLOCKED or N/A with a reason. |
-| **H1 Discovery + contribution** | Complete the framework record's question, main message, principal discovery or method/resource contribution, evidence boundary, novelty status and intended emphasis. Distinguish findings from method/resource contributions. Show alternatives only where supported. |
-| **H2 Motivating drawbacks** | Map each problem to primary evidence, scope, consequence, proposed advance and the investigation or argument addressing it. Separate unresolved facts from established limitations. Confirm real, relevant and fairly stated problems. |
-| **H3 Whole-paper storyline** | Present the complete framework record, including the storyline sheet, term table, logical steps, evidence dependencies, transitions, integrated conclusion, accepted decisions and unresolved facts. Complete the framework before detailed expansion. |
-| **H4 Results architecture** | Present ordered conclusive headings. For each: question, finding, story role, evidence/comparison, permitted inference, main display, SI, term-table dependencies and transition. Freeze the framework and term table before H5–H7 production. |
+| **H0 Intake and dependency gate** | [Intake](#intake-and-dependencies), mode and package scope. |
+| **H1 Discovery + contribution** | [Supported answer and novelty status](../../manuscript-storyline/references/planning.md#discovery-and-argument-checkpoints). |
+| **H2 Motivating drawbacks** | [The unresolved question and why it matters](../../manuscript-storyline/references/planning.md#discovery-and-argument-checkpoints). |
+| **H3 Whole-paper storyline** | [Readable research explanation](../../manuscript-storyline/references/planning.md#discovery-and-argument-checkpoints) and evidence links. |
+| **H4 Results architecture** | [Ordered findings and evidence allocation](../../manuscript-storyline/references/planning.md#discovery-and-argument-checkpoints). |
 | **H5 Visual architecture** | Storyboard main/SI figures and tables in order. Specify each claim, panel questions, real data sources, comparison conditions, encoding, takeaway and canonical terminology. Use the shared term table for panel labels, captions, table headers and callouts. Identify author artwork and authentic scored outputs. Confirm the evidence needed to tell the story. |
 | **H6 Real visual prototypes** | Produce representative panels and draft legends using canonical terms from the shared table; offer alternatives only for consequential uncertainty. Check fidelity/readability before review. Confirm communication and visual language, then extend the accepted approach appropriately. |
 | **H7 Results subsection, repeated** | Present a complete subsection, any supporting display/legend, necessary linked Methods/SI changes and material unresolved facts. Show its story role and paragraph logic. Confirm conclusion, evidence sufficiency, explanation, significance and visual alignment where displays are present. |
@@ -44,7 +42,7 @@ Follow the order below for a full research manuscript, preserving documented art
 
 ### Required production sequence
 
-Use the table in order. H7 follows the real-data prototypes when displays apply. Stabilize Results and figures before final prose for H8–H11. H9S remains independent of H9M. An earlier provisional item cannot satisfy a final checkpoint.
+For a full paper complete the [H1–H4 framework](../../manuscript-storyline/references/planning.md#framework-record-and-term-table-gate) before H5–H7. Check H1 and H2 against each other before settling H3. When displays apply, H7 uses actual H6 prototypes. Check final placement on the assembled page later. Prepare procedures and the SI inventory early. Stabilize Results and figures before final H8–H11 prose. Review H9S separately from H9M. Resolve a missing callout for necessary evidence or flag it and retain the evidence. A provisional item cannot satisfy a final check. Keep the full manuscript open while any applicable dependency, including H9S, is unresolved.
 
 ### Interaction at each checkpoint
 
@@ -57,24 +55,22 @@ Easy handles all applicable checkpoints internally. Use the following criteria i
 | H3 | Complete framework record, storyline, term table and main message. | Each logical step, transition, term-table distinction and meaningful framing alternative. |
 | H4 | Results order, headings, focus, decisive evidence and main/SI allocation. | Each subsection's question, conclusion, design, comparison, term-table dependency and role. |
 | H5 | Main/SI map, principal visual messages and canonical labels. | Every display, panel sequence, allocation, source, comparison and term-table dependency. |
-| H6 | Representative prototype with draft labels and legends. | Necessary figures/panels, encodings, layout, interpretation, legends and final-size readability. |
+| H6 | Representative prototype with draft labels and legends. | Review each panel, its encoding, layout, interpretation, legend and readability at the intended size. |
 | H7 | Each substantive subsection with displays as a unit; explicit batches allowed. | Plan, individual paragraphs/agreed small batches, panels/legends, completed section. |
 | H8 | Outline and complete Introduction. | Outline and paragraph purposes, then the complete prose preview followed by paragraph-by-paragraph confirmation. |
-| H9M | Consequential protocol/factual ambiguities and material scientific choices. | Structure, procedures, definitions, equations and statistics section by section; paragraph detail where needed. |
-| H9S | SI scope, allocation and material evidence choices. | Inventory, outline, supporting analyses, SI figures/tables, captions, callouts, numbering, cross-references and compiled pages section by section; paragraph detail where needed. |
-| H10 | Consequential interpretation changes; otherwise with H12. | Argument, paragraphs, prior work, limitations and closing synthesis. |
-| H11 | Complete abstract and title choice. | Headline selection, evidence balance, individual sentences and alternatives. |
+| H9M | Consequential protocol/factual ambiguities and material scientific choices. | Review procedures, definitions, equations and statistics section by section. |
+| H9S | SI scope, allocation and material evidence choices. | Review the inventory and outline, then each section with its analyses, displays, captions, numbering, pointers and compiled pages. |
+| H10 | Consequential interpretation changes; otherwise with H12. | Review the interpretation paragraph by paragraph, including prior work, limits and closing synthesis. |
+| H11 | Complete abstract and title choice. | Review the Abstract sentence by sentence, then the title, checking emphasis, evidence and alternatives. |
 | H12 | Integrated draft and material remaining decisions. | Whole argument, cross-section consistency, displays, SI and open issues. |
 
 Normal may combine packets while preserving discovery, drawbacks, storyline, Results and visualization decisions. Apply the [terminology and logical-continuity audit](paragraph-review.md#terminology-and-logical-continuity) at the relevant scope before presenting prose in H7–H11 and the integrated H12 packet. Include terminology decisions and consequential paragraph/sentence logic findings in those existing checkpoints; do not add separate approval stops for routine repairs. Expert reviews scientific meaning and communication, not every typo as a new decision.
 
 ## Whole-section preview and paragraph review
 
-For substantive section drafting or revision in Expert, prepare the complete requested section and apply the [terminology and logical-continuity audit](paragraph-review.md#terminology-and-logical-continuity) to every sentence, adjacent sentence pair and paragraph boundary before presenting it. Audit the revised wording itself after repairs; an audit of the earlier version does not validate the replacement. Keep preparation comprehensive even when approval proceeds in small units.
+In Expert, first resolve any pending plan or outline review in the [table for this stage](#interaction-at-each-checkpoint). When prose is due, preview the complete requested section as plain prose without TeX or code fences unless another format is requested. Then review the first unresolved prose unit. The author's agreed batch or order takes precedence. Previewing the whole section does not approve later units.
 
-Present the full section as readable plain prose for review, without LaTeX commands or a code block, unless the author requests another format. Then seek confirmation of one paragraph at a time, starting with the first unapproved paragraph. Showing the full draft does not approve its later paragraphs or terminology. Preserve accepted decisions, revise the paragraph under review, and recheck its boundaries with neighbouring paragraphs before advancing. Review acceptance and source-file application follow the author's existing authorization.
-
-A request for a bounded local edit, a different review order, source format or an agreed batch overrides this default within that scope. Normal and Easy retain their mode-specific review granularity; do not add paragraph approval stops to Easy.
+After a change, recheck the actual replacement in context, including both boundaries and later uses. Keep accepted material intact. A local request stays local. Source application requires the appropriate authorization.
 
 ## Results production loop
 
@@ -82,16 +78,7 @@ Use [manuscript-results](../../manuscript-results/SKILL.md) and its [production 
 
 ## Existing manuscript routing
 
-Identify the authoritative source, accepted decisions, requested scope and protected content. For full or substantive manuscript revision, complete the [whole-manuscript structure and paragraph audit](../../manuscript-audit/references/audit.md#whole-manuscript-structure-and-paragraph-audit) before rewriting. Reconstruct the present argument first. For major restructuring compare current/proposed discovery, drawbacks, argument, Results structure, displays and dependent sections. Explicitly bounded local wording/layout edits retain targeted verification; follow the applicable route below after the audit when a full revision is in scope.
-
-- Changed headline finding or whole-paper restructuring: H1–H4, then visual/subsection work.
-- Results reorganisation with accepted discovery: H3/H4; verify support without demanding redundant reapproval.
-- One substantive subsection: H7; revisit earlier decisions only if materially changed.
-- Figure-only revision: H5/H6, full relevant visual checks and caption/text synchronization.
-- Introduction drawback revision: H2/H8; inspect effects on Results claims.
-- Local wording/layout: preserve the accepted story and use targeted verification within authorization.
-- Audit-only: findings and concrete revision proposals; no automatic manuscript edits, raw-record changes or new experiments.
-- Post-review: use [submission-and-revision.md](submission-and-revision.md); preserve original reports and map comments to evidence, action, completion status, location and response. Apply relevant checkpoints to substantive changes; reviewer requests alone do not authorize experiments.
+Apply [scope and evidence](contract.md#scope-and-evidence) to the verified version. Reuse accepted decisions and reopen affected checkpoints only. For a major restructuring compare the current and proposed arguments and their evidence. For [reviewer requests](submission-and-revision.md), preserve reports and link each comment to evidence, action, status, location and response.
 
 ## Decisions, audit and completion
 
@@ -103,6 +90,6 @@ Report scientific support, terminology and defensive-language review, numerical 
 
 Lock the target journal or publisher template, source format, class/style, bibliography system, figure dimensions and output requirements at H0. If the target is unknown, mark the package **provisional** and do not describe generic output as journal-formatted. Retain the selected template and all figure/bibliography dependencies.
 
-Assemble main text, SI, displays, legends, references and supporting material. Compile the actual main and supplementary sources, resolve every citation and bibliography record, and inspect equations, floats, tables, figures, captions, numbering, page fit and final-size artwork. Run the multi-pass manuscript audit in [audit.md](../../manuscript-audit/references/audit.md#multi-pass-manuscript-audit) and report scientific support, terminology/defensive-language status, numerical reproduction, visual layers, compilation, layout, package completeness and venue compliance separately. Apply the [completion rule](workflow-state.md#recover-one-current-state) to the actual delivered version.
+Assemble the requested main text, SI, displays, legends, references and supporting material as applicable. Compile the relevant sources, resolve every citation and bibliography record, and inspect equations, floats, tables, figures, captions, numbering, page fit and final-size artwork. Run the multi-pass manuscript audit in [audit.md](../../manuscript-audit/references/audit.md#multi-pass-manuscript-audit) and report scientific support, terminology/defensive-language status, numerical reproduction, visual layers, compilation, layout, package completeness and venue compliance separately. Apply the [completion rule](workflow-state.md#recover-one-current-state) to the actual delivered version.
 
-Open the actual delivery package and check the editable main text, SI, compiled PDFs and submission letter together. Confirm that every main-text callout and hyperlink reaches the intended item, that SI figures and tables are visible under their printed numbers, and that each display shows the quantities described in the text. When files are consolidated or replaced, update the package manifest, links and any promises about attached data or code in the letter before removing superseded attachments. Verify the current journal's rules for separate data files and preserve internal reproducibility material at its authorized location.
+For authorized submission materials, determine the [applicable items](submission-and-revision.md#initial-submission) for the actual stage. Open the delivery package and compare the files with the authorized scope. Check a submission letter only if included in that scope. Confirm that every main-text callout and hyperlink reaches the intended item, that SI figures and tables are visible under their printed numbers, and that each display shows the quantities described in the text. When files are consolidated or replaced, update the package manifest, links and any promises about attached data or code in the letter before removing superseded attachments. Verify the current journal's rules for separate data files and preserve internal reproducibility material at its authorized location.

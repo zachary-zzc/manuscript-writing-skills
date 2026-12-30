@@ -5,4 +5,4 @@ description: "Develop or edit a scientific Introduction and its relationship to 
 
 # Manuscript Introduction
 
-Use the [shared Academic Writing rules](../manuscript-workflow/references/contract.md) once for this task. Read [Introduction](references/section.md). Establish what the closest work already answered and what remains uncertain. Match each promise to the Results and verify claims about prior work with the [literature guide](../manuscript-workflow/references/literature.md).
+Use the [shared workflow](../manuscript-workflow/references/contract.md) once. Keep wording edits local. For a substantive [Introduction](references/section.md), ground the motivation in what the closest work has established and the question this paper actually answers.

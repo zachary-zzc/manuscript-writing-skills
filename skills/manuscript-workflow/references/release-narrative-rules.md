@@ -2,15 +2,18 @@
 
 ## Hard rules
 
-- Lead with the strongest supported contribution and its decisive evidence. Explain the reader's problem, the gap in prior work and what the result establishes. Distinguish the main discovery from supporting work, illustrations and scale. Close with the implication the evidence warrants.
-- Give each experiment, section and display a scientific purpose. Keep procedural details where they support interpretation or reproducibility. Remove redundant narration of the research process.
-- Keep the original evaluation question, relevant conditions and comparator explicit. State advantages, parity, costs, worse outcomes and exceptions accurately. Explain a trade-off only when the evidence supports that explanation. Never switch endpoints after seeing results, select favorable evidence or bury a result that changes the answer.
-- Treat tone as an editorial check after reasoning. A limitation that changes interpretation belongs next to the relevant claim. Preserve necessary negative and null findings, uncertainty, ethics, safety and reproducibility disclosures.
+Choose the strongest answer the work supports. What evidence lets a reader distinguish it from the nearest plausible alternative? Give that evidence prominence. State the finding and what it changes. Preserve equally important results. A procedure, example or large sample earns space for what it helps establish.
+
+- **Headline.** Select the comparison that directly answers the question. Name the observed outcome, baseline and material conditions. State a cost beside an advantage if both determine the answer. Check which cases account for an aggregate effect and whether the same conclusion holds in the population named.
+- **Main text.** Keep indispensable support and every result that changes the interpretation visible, including parity, worse outcomes, null findings, uncertainties and relevant exceptions. Never change the endpoint, denominator, population or comparator to obtain a stronger story. Explain which evidence supports a trade-off.
+- **Methods, displays and supplements.** Place definitions and reproducibility details where readers need them. Retain secondary analyses and provenance with traceable pointers. An exception that reverses a claim needs an explanation at the claim even when the full analysis is elsewhere. Preserve required reporting, ethics and safety disclosures.
+- **Discussion.** Distinguish the demonstrated result from implications for other conditions or uses. Explain a remaining uncertainty where it affects an inference. End with the supported consequence.
+- **Private record.** Keep revision history, tentative alternatives and internal checks outside reader prose. Detailed responses to reviewers belong in correspondence unless necessary to understand the science. Preserve original records.
 
 ## Comparison tables
 
-In main and supplementary tables, place the values for the conditions being compared side by side. Keep a difference column when it answers a distinct scientific question and its heading and caption make the calculation clear. State the direction and units of the difference. For a paired difference, identify what was matched and how the differences were averaged. Omit redundant or unclear columns. If the manuscript cites a secondary analysis whose column is removed, preserve its finding in a brief sentence with the comparison and its scope.
+For table layout and decisions about difference columns see [comparing values](../../manuscript-figures/references/captions-tables.md#comparing-values-in-tables).
 
 ## Mandatory defensive-writing audit
 
-Check the requested scope for empty self-criticism, promotional claims and defensive qualifications. Judge phrases in context. Keep the precise condition that a reader actually needs. For ordinary writing apply the correction in the requested prose. For an explicit defensive-writing audit report every instance with wording, location, reason and evidence-supported replacement. A factual question or a request for prose alone does not call for an extra list.
+Check the requested prose for inflated claims and empty self-criticism. Apply the [qualification test](writing-style.md#remove-defensive-writing-without-hiding-boundaries) in context. For an explicit audit give each instance, location, reason and supported replacement. Otherwise return the corrected prose without an extra list.

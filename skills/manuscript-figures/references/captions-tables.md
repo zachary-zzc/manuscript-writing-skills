@@ -8,5 +8,8 @@ Apply the shared [direct-prose guidance](../../manuscript-workflow/references/wr
 
 Tables should answer a consequential quantitative or substantive comparative question. Avoid checklist filler, unsupported capability rankings and arbitrary table quotas. Include units, direction where useful, consistent precision, denominators and material protocol differences. Use restrained, readable structure and concise labels. Do not repeat all table values in prose or duplicate content in the legend.
 
-**Gate:** each display and its legend are independently interpretable, faithful to source evidence and consistent with the narrative.
+#### Comparing values in tables
 
+In main and supplementary tables, place the values for the conditions being compared side by side. Keep a difference column when it answers a distinct scientific question and its heading and caption make the calculation clear. State the direction and units of the difference. For a paired difference, identify what was matched and how the differences were averaged. Omit redundant or unclear columns. If the manuscript cites a secondary analysis whose column is removed, preserve its finding in a brief sentence with the comparison and its scope.
+
+**Gate:** each display and its legend are independently interpretable, faithful to source evidence and consistent with the narrative.
