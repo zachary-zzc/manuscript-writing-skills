@@ -12,7 +12,7 @@ Use the [shared workflow](references/contract.md) once. The requested action det
 - To measure writing quality across versions or track revision effort, use the [first-draft evaluation](../manuscript-audit/references/audit.md#first-draft-evaluation). Keep scoring separate from composing a passage.
 - Answer a question, explain a paper or edit wording directly. For a manuscript diagnosis start with the [reader's view](../manuscript-audit/references/audit.md#whole-manuscript-structure-and-paragraph-audit).
 - For an unsettled question about contribution or emphasis, consult [scientific planning](../manuscript-storyline/references/planning.md). Apply the [relevant guidance](#select-the-owner) to each substantive deliverable. Follow the same argument across all requested items.
-- For a whole paper use [production and review](references/workflow.md). Recover the [version and decisions](references/workflow-state.md) for a continuation. Check [literature](references/literature.md) or [journal correspondence](references/submission-and-revision.md) when required.
+- For a whole paper or linked sections, [carry one argument through the draft](references/workflow.md#carry-the-argument-through-the-draft). Recover the [version and decisions](references/workflow-state.md) for a continuation. Check [literature](references/literature.md) or [journal correspondence](references/submission-and-revision.md) when required.
 
 ## Select the owner
 

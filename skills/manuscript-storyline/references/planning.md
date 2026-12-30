@@ -24,7 +24,7 @@ Check H1 and H2 together. Would the closest approach already support the propose
 
 What inference, indispensable support or material boundary would disappear if a subsection were removed? Combine repeated conclusions. Reusing a baseline can be justified when the next comparison tests a different explanation. Support need not be a separate discovery. Check which observations account for aggregate effects and whether objectives, conditions or eligibility changed. Preserve null results and important exceptions. Never force a one-to-one correspondence between prior limitations, components and findings.
 
-Read the headings and opening sentences without product names, figure numbers or evaluative adjectives. Can a reader explain the conclusion and why the next comparison matters? Check that the Introduction promises what the findings deliver and that readers have a reason to expect each principal result.
+Read the headings and openings without the names of tools, figures or datasets. Which finding would a new reader call primary? Compare it with H3. If they differ, restore the missing premise or promote the direct evidence before its illustration. Keep a necessary derivation ahead of a claim that depends on it. Use this order in the [working draft](../../manuscript-workflow/references/workflow.md#carry-the-argument-through-the-draft).
 
 ## Review under the selected mode
 

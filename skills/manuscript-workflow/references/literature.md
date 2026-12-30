@@ -14,9 +14,15 @@ Deduplicate by verified identifiers and bibliographic identity, then inspect amb
 
 ## Learn from published writing
 
-When the author requests published models or disciplinary phrasing remains a problem, inspect a passage from a paper with a similar question and audience. Reuse available verified examples first. Identify what the reader already understands, which difficulty motivates the next sentence, and how the authors make a result answer that difficulty. Compare a second example if the choice is unclear. Keep the source and location with the working evidence.
+A phrase can be idiomatic and still perform the wrong job. For requested examples or a persistent language problem, locate the first sentence where the reader loses the argument. Decide what the preceding text establishes and what the next sentence needs.
 
-Apply one concrete choice where this draft needs it. For instance, explain what the existing comparison settles before asking which alternative remains possible. Reread the passage to see whether the choice removes the original ambiguity. Use established terminology and write original sentences. An abstract can illustrate a transition. Claims about prior capabilities, omissions or novelty require the [scientific search](#search-the-scientific-question) and evidence for that precise claim.
+If an edit remains awkward, paraphrase the intended inference first. A missing result requires the study record. A disputed scientific premise requires the [evidence search](#search-the-scientific-question). For an unresolved phrasing or transition, inspect a published passage before trying another rewrite. Use a full section for a claim about section structure.
+
+**Find a comparable passage.** Search by field, section and scientific relationship. Compare two published papers when possible. Prefer a close match in the target journal and a second paper that makes the same kind of inference. Read the surrounding sentences, including the ending. If only excerpts are available, use them only for the wording or relationship they actually show. Verify publication and record the location privately. Reuse inspected material, respect source restrictions and describe any access gap accurately. A title or search snippet alone cannot show how the passage works.
+
+**Use the relationship.** What do the authors name as the subject? What action, condition or comparison follows? Where does the reader learn the outcome? Distinguish an unanswered question from a question the study resolves. Keep conventional terms. Reconstruct the passage in original language from the present evidence and the author's explanation. Leave other papers' facts, claims and distinctive wording behind. A scientific claim requires its own [evidence search](#search-the-scientific-question).
+
+**Check in context.** Read the revision without the models. Prefer the wording that makes the reader's first interpretation accurate and the next sentence expected. If both versions read well, retain the author's supported wording. Once the issue is resolved, stop searching.
 
 ## Judge support separately from identity
 

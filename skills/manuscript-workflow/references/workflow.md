@@ -1,6 +1,14 @@
 # Whole-manuscript coordination
 
-For whole-paper production use the [current version and decisions](workflow-state.md) and complete every applicable dependency below. Section-only work needs just the relevant dependencies.
+For a whole paper or linked sections, carry one argument through the [current record](workflow-state.md). Follow the applicable stages below. A local edit needs only the affected dependencies.
+
+## Carry the argument through the draft
+
+**Start from the evidence.** At H3–H4 write a passage that answers the main question, using the decisive evidence and the condition that most changes its interpretation. Keep its source beside it in the existing outline. Test it against the strongest exception. Identify the words that must survive editing for the finding to remain true and complete. Develop that passage directly into Results, a derivation or the relevant synthesis. Reconstructing the answer from topic labels later can change the question.
+
+**Write across sections.** Read each central finding beside its defining method and display. Work back to the precise uncertainty motivating it, then forward to what the finding changes. Give readers the necessary distinction before they meet the comparison. Let each section add its own reasoning. If a detailed example gets a heading and the central answer survives only in a closing aside, change the order or emphasis. Revise dependent passages when the answer changes.
+
+**Read in publication order.** Put the private explanation aside. Apply the [two readings](../../manuscript-audit/references/audit.md#two-readings-of-the-argument) to the assembled prose. Repair the earliest cause and recheck the affected sentences, their neighbours and the distant claims that depend on them. Use the [stopping rule](contract.md#decisions-and-feedback).
 
 ## Confirm the mode once
 

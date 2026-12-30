@@ -8,7 +8,7 @@ Use this only to measure editing effort or compare writing procedures. Keep the 
 
 **Fix the sample first.** Use one requested deliverable and its first complete response as a unit. A title and abstract requested together count once. Preserve the source, constraints, prior decisions and first response. Include successes. Repeated comments about one delivery are evidence about that unit. A new objective or new data start a different task. Keep unresolved cases visible. Never infer an acceptance rate from selected complaints.
 
-**Read without version labels.** Recover what a reader could conclude, then check the source and instructions. For each necessary repair quote the earliest affected words and state what must change. Equivalent supported expressions pass.
+**Read without version labels.** Give readers the applicable author preferences with the task. Check register against the actual first sentences even if the science passes. Recover what a reader could conclude, then check the source and instructions. For each necessary repair quote the earliest affected words and state what must change. For language complaints, state the actual takeaway and identify the sentence pair a reader would have to reread. Test the proposed repair in context. A single awkward phrase may need local editing even when the argument passes. Equivalent supported expressions pass.
 
 | Code | Observable reason to return the text |
 |---|---|
@@ -42,6 +42,15 @@ For each important gap choose the repair that addresses its cause. If readers la
 
 This audit depth applies in Easy, Normal and Expert. The mode controls human review checkpoints, not terminology, paragraph or sentence checking standards. Audit-only requests produce findings and concrete revision proposals without automatically editing the manuscript, changing raw records or launching experiments.
 
+## Two readings of the argument
+
+1. Hide the title, abstract and private notes. Read the body in order. Write down the question, main finding, decisive comparison or reasoning, and condition that changes the answer. Cite the first passage establishing each. If the reader must infer the central result from a later illustration, revisit its placement. A familiar writer's reconstruction is a self-check.
+2. Read the title and abstract as promises. Trace each material claim back to the relevant body passage, defining method and supporting evidence, including displays and supplements where applicable. Check the reverse direction too. Does the summary communicate the main finding a body reader would report? Does the ending preserve its scope?
+
+For a mismatch, locate the earliest missing premise, changed unit, shifted emphasis or unsupported inference. Apply [sentence continuity](../../manuscript-workflow/references/paragraph-review.md#3-sentence-continuity) to the revision and both boundaries. Repeat the affected reading without the notes. For linked excerpts, check only the supplied span and state which readings were possible.
+
+For an evaluation, fix the central claims before scoring. Report supported claims over all such claims, the specific conflicts or missing links, and whether the body reader recovered the intended question and answer. Keep these diagnostics separate from [first-draft outcomes](#first-draft-evaluation). One paper counts once, even if many sections changed.
+
 ## Multi-pass manuscript audit
 
 Run the following passes for every new or substantially revised full manuscript. Record each pass separately in the existing audit ledger and rerun affected passes after any material change.
@@ -49,7 +58,7 @@ Run the following passes for every new or substantially revised full manuscript.
 1. **Architecture and evidence pass** after H1–H4. Check the framework record, question, contribution, drawback map, Results order, claim boundaries, evidence dependencies and complete terminology table. Record its version and unresolved entries.
 2. **Results–figure pass** after H7 and every figure iteration. Check numerical reproduction, source fidelity, denominators, conditions, panel geometry, encodings, captions, callouts, final-size readability and the four independent visual layers.
 3. **Supplementary Information pass** after H9S. Check the SI inventory and outline, supporting analyses, protocols, source data, supplementary figures/tables, captions, references, assets, main-text callouts, numbering, cross-references and compiled SI pages. Apply the same visual audit to every supplementary display and reject orphan, duplicate or unsupported items.
-4. **Cross-section language pass** after H8–H11. Check terminology, abbreviations, claim strength, transitions, citations, defensive language, uncertainty, limitations, negative findings, ethics, safety and reproducibility boundaries across every section, SI item and display.
+4. **Cross-section language pass** after H8–H11. Perform the [two readings](#two-readings-of-the-argument). Check terminology, abbreviations, claim strength, transitions, citations, defensive language, uncertainty, limitations, negative findings, ethics, safety and reproducibility boundaries across every section, SI item and display.
 5. **Integrated package pass** at H12. Compile main text and SI, inspect actual pages and figures, resolve citations and numbering, verify references, freeze the terminology table against the rendered package, check layout and package dependencies, then rerun the terminology and defensive-language checks on the final rendered version.
 
 For each check record **passed**, **failed**, **not assessed**, **requires author input**, or **N/A with a reason**, against the actual version. Only passed checks and justified exclusions satisfy the [completion rule](../../manuscript-workflow/references/workflow-state.md#recover-one-current-state). Report unresolved checks and deliver verified portions separately. Never mark the whole package ready while an applicable check is open.

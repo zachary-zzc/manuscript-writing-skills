@@ -20,7 +20,9 @@ Use the recorded endpoint. A composite pass rate may answer a different question
 
 ## Write direct academic prose
 
-Make the subject, action, object and comparison clear on first reading. Keep explanatory clauses and purposeful repetition when they let the reader follow an inference. Join fragments that split a single thought. Preserve separate claims that need different evidence.
+Use the entity actually observed as the subject of a finding. A more familiar noun can change the unit of analysis. Prefer a verb that states what happened. When a comparison is complete, name the alternatives and state the difference directly. Distinguish a result from a remaining uncertainty. If the study resolves a question, give its answer directly. For a real gap identify precisely what the evidence cannot distinguish and why.
+
+Test an awkward sentence with its neighbours. Read the passage once as a colleague would explain it. Keep the connective words that carry the reasoning into the formal version. Join fragments that express one thought. Split claims with different evidence. If a simpler rewrite loses the condition or implies a different comparison, keep the precise original.
 
 Unpack unfamiliar noun stacks and newly coined compounds when their relationships are unclear. State what modifies, measures or acts on what. Keep the actor, action and object close enough to follow without holding several intervening clauses in memory; move or split deeply embedded clauses where that helps. Prefer a familiar literal verb to an unclear metaphor or a verb newly formed from a noun. Preserve established terminology, exact formal names, quotations, necessary technical detail and uncertainty; explain an unfamiliar term rather than replacing a precise distinction with a vague word.
 
@@ -49,6 +51,8 @@ Apply author comments about scenario, emphasis and structure to the scientific n
 ### Word choices
 
 In newly written manuscript prose, avoid the author's rejected wording “using,” “scientific reporting,” “backbone,” “copies” and vague “per system.” Rewrite the actual operation, model, object or condition. Inspect context instead of global string replacement. Preserve faithful quotations, technical names, code, instrument wording and indispensable mathematical meanings.
+
+In this author’s new prose, avoid “leaves open” and similarly indirect statements of uncertainty. Name the actual observation, decision or missing distinction. Preserve exact quotations and protected text. This preference does not imply that an expression is ungrammatical.
 
 Avoid “connect” as a generic relational verb in manuscript prose; describe the specific relation or operation. Preserve exact quotations and necessary technical terms.
 
