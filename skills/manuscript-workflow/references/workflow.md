@@ -4,11 +4,11 @@ For a whole paper or linked sections, carry one argument through the [current re
 
 ## Carry the argument through the draft
 
-**Start from the evidence.** At H3–H4 write a passage that answers the main question, using the decisive evidence and the condition that most changes its interpretation. Keep its source beside it in the existing outline. Test it against the strongest exception. Identify the words that must survive editing for the finding to remain true and complete. Develop that passage directly into Results, a derivation or the relevant synthesis. Reconstructing the answer from topic labels later can change the question.
+**At H3–H4, write the argument in the target language.** Keep one continuous explanation in the [current record](workflow-state.md). For each central finding, show what earlier evidence establishes, what remains to be resolved and what this study adds. State how the findings fit together and which condition most changes the conclusion. Test against the strongest exception. Keep source locations alongside the prose. Reuse this text when developing sections.
 
-**Write across sections.** Read each central finding beside its defining method and display. Work back to the precise uncertainty motivating it, then forward to what the finding changes. Give readers the necessary distinction before they meet the comparison. Let each section add its own reasoning. If a detailed example gets a heading and the central answer survives only in a closing aside, change the order or emphasis. Revise dependent passages when the answer changes.
+**During drafting, read across sections.** Read a finding beside its defining method and display. Check the reader has the necessary concepts at first use, even when Methods comes later. Read successive Results subsections together before finalizing the surrounding sections. If the central finding appears only in a closing aside, give it the space now occupied by an illustration or procedural detail. Preserve the route from the motivation to the evidence and its consequence as each section does its own work.
 
-**Read in publication order.** Put the private explanation aside. Apply the [two readings](../../manuscript-audit/references/audit.md#two-readings-of-the-argument) to the assembled prose. Repair the earliest cause and recheck the affected sentences, their neighbours and the distant claims that depend on them. Use the [stopping rule](contract.md#decisions-and-feedback).
+**After assembly, read in publication order.** Apply the [two readings](../../manuscript-audit/references/audit.md#two-readings-of-the-argument) to the complete current text, including passages between the main comparisons. Repair the earliest cause and recheck the affected wording, boundaries and dependent claims. Use the [stopping rule](contract.md#decisions-and-feedback).
 
 ## Confirm the mode once
 

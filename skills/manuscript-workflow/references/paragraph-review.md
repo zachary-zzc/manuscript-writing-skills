@@ -2,7 +2,13 @@
 
 ## Compose the passage
 
-For a new draft use the [shared process](contract.md#write-for-the-reader). Use this guide for a close reading, a recurring defect or a full audit. Start where the reader first needs an unstated premise. If a new experiment, concept or conclusion has appeared without a reason, check the paragraph's role before editing its sentences.
+Start with the clearest supported explanation, in sentences the paper can use. If the author explained it more clearly than the draft, preserve the logic and emphasis. When changing languages, express the relationship idiomatically in the target language. Check the scientific meaning against the original.
+
+**Build from what the reader knows.** Start where the audience has enough context. Explain what the observation changes about the question at hand. Before introducing the next comparison, identify the uncertainty, alternative explanation or practical consequence that makes it relevant. If the studies are parallel, state their common purpose without implying that one caused or prompted the other. Keep a finding and the reasoning needed to interpret it within reach of each other.
+
+**Add detail where it earns its place.** Introduce a measure through what it distinguishes, a method through the inference it permits and a condition where it changes the answer. Put numbers, citations and display references beside the statements they support. Reread with the details in place. If they separate a premise from its consequence, move the interruption or finish the explanation first. Do not add stock transitions.
+
+**When the prose feels fragmented**, read the entire affected stretch before replacing words. If it alternates between studies or populations, group the evidence by the question it resolves. Keep a direct side-by-side comparison when the contrast is the point. When returning to an earlier group, name it and explain what has changed. If the order is sound, [repair the sentence pair](#3-sentence-continuity).
 
 ## Terminology and logical continuity
 
@@ -51,7 +57,7 @@ For a substantial review note the paragraph location, purpose, claim, support, r
 
 **Read the replacement again.** After an insertion, deletion, move or translation, read the preceding sentence, the changed text and the following sentence together. Check the newly adjacent pair at a deletion and both sites of a move. Follow distant references, definitions, conditions and conclusions that depended on the old wording. Repair within permission. For a single-sentence deliverable read it alone as well. Include the comparison, outcomes and costs needed for that particular decision. Keep unrelated caveats out.
 
-**Read the passage through.** Can a reader reconstruct the question, reasoning and answer from the visible words? Find the words that support each step. Read the question beside the answer. If they concern different quantities, subjects or alternatives, explain the change or restore the intended comparison. Compare that reading with the starting explanation, evidence and original objection. Restore supported premises and correct new assertions. Apply the [revision and stopping rule](contract.md#decisions-and-feedback) when the problem persists. This is a writer's self-check. It cannot measure human comprehension.
+**Read the passage through.** Restate the claim without rereading the working notes. Point to the words that establish each step. If a sentence is technically accurate but takes a second reading, isolate the competing interpretation or the relationship the reader has to reconstruct. State that relationship directly and reread the surrounding passage. A correct overall summary cannot clear a difficult local passage. Apply the [stopping rule](contract.md#decisions-and-feedback). This self-check cannot measure human comprehension.
 
 ### Show how the argument develops
 
