@@ -59,6 +59,18 @@ For a substantial review note the paragraph location, purpose, claim, support, r
 
 **Read the passage through.** Restate the claim without rereading the working notes. Point to the words that establish each step. If a sentence is technically accurate but takes a second reading, isolate the competing interpretation or the relationship the reader has to reconstruct. State that relationship directly and reread the surrounding passage. A correct overall summary cannot clear a difficult local passage. Apply the [stopping rule](contract.md#decisions-and-feedback). This self-check cannot measure human comprehension.
 
+### Repair reported fragmentation
+
+On a request to fix flow, first read the actual text without outside explanations. Record the earliest location where the reader must look ahead, backtrack or silently supply a relationship. Capture the words on both sides and the plausible unintended reading. Check all boundaries in scope, including the sentences entering and leaving a passage. A clear conclusion does not resolve an earlier break.
+
+**Fix the dependency before the wording.** What did the reader need to know at that point? Check the evidence before adding it.
+
+- If a phrase refers to several alternatives, locate where each one was actually named. Give the comparator beside its value before referring to the pair. A grammatical plural can conceal a missing alternative.
+- If the paragraph switches outcomes to insert a side result, keep the finding and its interpretation together. When returning from a subset to a wider group, identify the group before giving a new number. Explain why the second measure matters if it can reveal something the first misses.
+- If the wording presumes a result, try the least favorable interpretation still allowed by the data. State the measured contrast and the quantity its uncertainty describes. Where the direction is unresolved, avoid presuming an effect of unknown size.
+
+**Close the original objection.** Read the new pair in context without the notes. Point to the words that now establish the missing relation. Check that the repair preserved the decisive evidence and introduced no new break at either edge. Keep clear passages intact. For requested scoring apply the [same criteria](../../manuscript-audit/references/audit.md#scoring-manuscript-prose) to the same span before and after. For audit only, propose the repair without changing the manuscript. Apply the shared [stopping rule](contract.md#decisions-and-feedback).
+
 ### Show how the argument develops
 
 For a requested explanation or detailed review, identify the sentence by its opening words or number. Describe what a reader could infer, the first unsupported step, the wording that fixes it and what remains uncertain. Show how the conclusion prepares the next paragraph when relevant. In ordinary drafting deliver the prose. Do not attach a checklist or require approval of every sentence.

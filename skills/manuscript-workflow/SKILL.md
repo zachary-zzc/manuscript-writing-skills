@@ -5,11 +5,13 @@ description: "Academic Writing for scientific manuscripts. Use to frame a contri
 
 # Academic Writing
 
+**Before opening files for a score, flow review or full revision**, retrieve the reader-facing text alone. Record the apparent claim and first stumbling point before any separate evidence, author explanation or previous review. Never batch these reads. If already exposed, label the result a self-check.
+
 Use the [shared workflow](references/contract.md) once. Determine the reading span and permission to change meaning separately.
 
 ## Decide the next step
 
-- To measure writing quality across versions or track revision effort, use the [first-draft evaluation](../manuscript-audit/references/audit.md#first-draft-evaluation). Keep scoring separate from composing a passage.
+- For scores, version comparisons or recurring feedback use the [prose scorecard](../manuscript-audit/references/audit.md#scoring-manuscript-prose) and [first-draft evaluation](../manuscript-audit/references/audit.md#first-draft-evaluation). Keep scores out of composing.
 - Answer a question or explain a paper directly. For wording or flow, follow [polishing](../manuscript-polishing/SKILL.md) across the requested span. For a manuscript diagnosis start with the [reader's view](../manuscript-audit/references/audit.md#whole-manuscript-structure-and-paragraph-audit).
 - For an unsettled question about contribution or emphasis, consult [scientific planning](../manuscript-storyline/references/planning.md). Apply the [relevant guidance](#select-the-owner) to each substantive deliverable. Follow the same argument across all requested items.
 - For drafting or restructuring a paper or linked sections, [carry one argument through the draft](references/workflow.md#carry-the-argument-through-the-draft). Recover the [version and decisions](references/workflow-state.md) for a continuation. Check [literature](references/literature.md) or [journal correspondence](references/submission-and-revision.md) when required.
