@@ -8,7 +8,7 @@ Start with the clearest supported explanation, in sentences the paper can use. I
 
 **Add detail where it earns its place.** Introduce a measure through what it distinguishes, a method through the inference it permits and a condition where it changes the answer. Put numbers, citations and display references beside the statements they support. Reread with the details in place. If they separate a premise from its consequence, move the interruption or finish the explanation first. Do not add stock transitions.
 
-**When the prose feels fragmented**, read the entire affected stretch before replacing words. If it alternates between studies or populations, group the evidence by the question it resolves. Keep a direct side-by-side comparison when the contrast is the point. When returning to an earlier group, name it and explain what has changed. If the order is sound, [repair the sentence pair](#3-sentence-continuity).
+**Choose paragraph breaks by the argument.** Before drafting, group related observations by the conclusion they support. Decide what the reader will understand by the end of each group and what the next one adds. Give the central comparison room to develop. A change of source, figure, analytical step or rhetorical function need not start a paragraph. Check the [resulting structure](#2-paragraph-reverse-outline) before editing the sentences.
 
 ## Terminology and logical continuity
 
@@ -39,9 +39,15 @@ When notation is dense, compare each symbol's definition, inputs, units and scop
 
 ### 2. Paragraph reverse outline
 
-Read the heading, then the opening and closing sentences of each paragraph. What does the paragraph establish, on what evidence, and why here? Check the full text. Where a heading promises an answer, locate it. At a paragraph or section break, read the last sentence and the next opening together. A change of topic can be clear from a heading. An unexplained change of question, sample or experiment still needs orientation.
+**Read each section as continuous prose.** Set the outline aside. For each paragraph in order, state in a short clause what it establishes. Read those clauses as an argument. Check the middle of each paragraph for a change of outcome, population or assumption that its opening and ending conceal. A list of topics, a return to an unfinished comparison or a conclusion before its premise locates a possible break. Check the full paragraphs around it, including across headings. For substantial reviews use the existing outline for locations, support, dependencies and repairs.
 
-For a substantial review note the paragraph location, purpose, claim, support, relation to its neighbours and any repair in the existing outline. Check what each recurrence adds. A reminder, a self-contained caption and an interpretation can each serve a purpose. If two passages perform the same work, integrate them without losing evidence or a needed distinction.
+**Test the grouping in both directions.**
+
+- **One point spread over several paragraphs.** Read the run without the breaks. Can the reader now see a contrast, its basis and its consequence together? A setup, figure announcement, isolated exception or recap may belong with the finding it qualifies. Bring separated evidence back to its claim and rewrite the passage once, removing duplicate openings. Preserve each denominator and condition.
+- **Several points in one paragraph.** If a sentence answers a different question, move it to the passage that needs it or develop it separately. Name the question on either side of a proposed join. The same cases can yield different outcomes. A change in a measurement and the proportion crossing a threshold may need separate explanations. Keep subgroup evidence with an aggregate when it explains that aggregate. Keep separate steps in a long derivation when each establishes something the next step needs.
+- **Order and emphasis.** Check what each break lets the reader distinguish. A heading should cover the reasoning below it. Move a misplaced passage or revise the heading. A short paragraph can stand when it makes a distinct, complete point. Length alone cannot justify joining, splitting or padding.
+
+**Reread after regrouping.** Trace the opening claim through the evidence to the last sentence of each changed paragraph, then read the surrounding paragraphs together. Check both locations of any move. With formatted output distinguish real boundaries from page breaks and interruptions by displays. Repair layout separately if the argument is intact.
 
 ### 3. Sentence continuity
 
@@ -61,9 +67,9 @@ For a substantial review note the paragraph location, purpose, claim, support, r
 
 ### Repair reported fragmentation
 
-Read the text alone in publication order. For each point where a reader must look ahead, backtrack or supply a relationship, record the two passages and the reading the text permits. Check the whole requested span and its edges. Repair the earliest cause first.
+Start with [whole paragraphs](#2-paragraph-reverse-outline) across the requested passage and its edges. A clear last sentence and a clear next opening can still divide one argument poorly. Settle the grouping before [checking sentence pairs](#3-sentence-continuity). Record where a reader must look ahead, backtrack or supply a relationship.
 
-**Reconstruct each comparison from its source.** Before polishing a dense passage, group the results by the question they answer. Within each group note the comparator, eligible cases and criterion. Keep a reported measurement, an input chosen for a test and a calculated limit distinct. Put the explanation with the result it belongs to. Where one sentence names two criteria, explicitly identify which one governs a following claim about alternatives, or move that claim beside its own criterion. Never let the reader infer this from the order of the numbers.
+**Reconstruct each comparison from its source.** Before polishing a dense passage, group the results by the question they answer. Within each group note the comparator, eligible cases and criterion. Keep a reported measurement, an input chosen for a test and a calculated limit distinct. Put the explanation with the result it belongs to. Where one sentence names two criteria, explicitly identify which one governs a following claim about alternatives, or move that claim beside its own criterion. Try reading the new claim under the previous condition. If that changes the meaning, identify the words that rule it out. Distinguish results for all eligible outcomes from those for the optimum.
 
 **Restore the missing step.** Reread the main text without the supplement or notes. If one event is said to change another, identify what connects them in the main text. When an intermediate step is essential, carry that step into the explanation even if a figure or supplement already gives it. Where the evidence supports only association, report that relationship directly. For a surprising pattern, give the mechanism or a short derivation if established. For a minimum or a universal claim, explain both how one case works and what rules out the alternatives. A change in eligibility requires checking that argument again. For a new comparison, state what the preceding result cannot distinguish. Keep each finding beside its explanation. Test the least favorable interpretation the evidence permits before describing the direction of an effect or its uncertainty.
 
